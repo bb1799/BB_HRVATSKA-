@@ -1,972 +1,1196 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="htv1" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt1hd.gif" group-title="Hrvatska", HRT  1 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30473
+#EXTINF:-1 tvg-id="HRT.1.rs" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKohfD5ypdg2m6ikbzbe06Uv31nZ9QNEc2II8a_JQZHzps.png" group-title="HRVATSKA", HRT 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33669
 
-#EXTINF:-1 tvg-id="htv2" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt2hd.gif" group-title="Hrvatska", HRT  2 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30474
+#EXTINF:-1 tvg-id="HRT.2.rs" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKoucnSfXkrA3gF8r0mnxsgg1G_xYBgnRqJatujI3d4jsw.png" group-title="HRVATSKA", HRT 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33667
 
-#EXTINF:-1 tvg-id="htv3" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt3hd.gif" group-title="Hrvatska", HRT 3 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30475
+#EXTINF:-1 tvg-id="HRT.3.rs" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKoBMBUhCddmQeGSiF-Tj1Z3ICU7NZ39aEn1Mmk84UVnkY.png" group-title="HRVATSKA", HRT 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33665
 
-#EXTINF:-1 tvg-id="nova" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/nova.gif" group-title="Hrvatska", Nova TV HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/78320
+#EXTINF:-1 tvg-id="HRT 4 HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKoAd8IFzzpIL7aVMNP5F3PuVnkYaoVbsUa3m1PcXNyNFY.png" group-title="HRVATSKA", HRT 4 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33663
 
-#EXTINF:-1 tvg-id="rtl" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlhrvatskahd.gif" group-title="Hrvatska", RTL HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30476
+#EXTINF:-1 tvg-id="HRT INT HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKoPt38RIfrm_8PYJbghCpWo5tgfKko7JAJ5dnFDnjOLx8.png" group-title="HRVATSKA", HRT INT HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33661
 
-#EXTINF:-1 tvg-id="rtl2" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtl2hrvatska.gif" group-title="Hrvatska", RTL 2 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45
+#EXTINF:-1 tvg-id="Nova.TV.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYZHG1jqNA8-5_ncTJW7fBsYjMXn72fbMbaEQ8bQ7keAKw.png" group-title="HRVATSKA", NOVA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33653
 
-#EXTINF:-1 tvg-id="doma-tv" tvg-logo="http://repo.ottshow.net/pikoni/hrvatska/domatv.gif" group-title="Hrvatska", Doma HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/112
+#EXTINF:-1 tvg-id="RTL.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onES4hEe7HIzdKwFXseWoCR.png" group-title="HRVATSKA", RTL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33660
 
-#EXTINF:-1 tvg-id="n1-hr" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/n1hr.gif" group-title="Hrvatska", N1 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/3774
+#EXTINF:-1 tvg-id="Banovina TV HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYatdF9Bg_kE2mquBaPpxfm3ltW-rMGZofbKgGo0pTTtSA.png" group-title="HRVATSKA", Banovina TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33652
 
-#EXTINF:-1 tvg-id="htv1" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt1.gif" group-title="Hrvatska", HRT 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/40
+#EXTINF:-1 tvg-id="Doma.TV.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYeDFgLEAwM50NMnOtdiQP9JO993WA-v2IreZFboYsh-g.png" group-title="HRVATSKA", DOMA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33654
 
-#EXTINF:-1 tvg-id="htv2" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt2.gif" group-title="Hrvatska", HRT 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/41
+#EXTINF:-1 tvg-id="HNTV HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRG8JB3FRkNvHmU-OyS0PrBRuwI1Wc0Akfj4Cf8d-n8UK1f55J3N88-QN-w4z-W1EBl-sQTggo3VflA2JYHdmBhw.png" group-title="HRVATSKA", HNTV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33651
 
-#EXTINF:-1 tvg-id="htv3" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt3.gif" group-title="Hrvatska", HRT 3
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/353
+#EXTINF:-1 tvg-id="KanalRi.hr" tvg-logo="http://smartntv.pro/logokanali/hrv/kanalr1.png" group-title="HRVATSKA", Kanal RI HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33649
 
-#EXTINF:-1 tvg-id="htv4" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt4.gif" group-title="Hrvatska", HRT 4
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/354
+#EXTINF:-1 tvg-id="Laudato.TV.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omp1YBpQOdCrP8lgEo_gBpM.png" group-title="HRVATSKA", Laudato TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33648
 
-#EXTINF:-1 tvg-id="htv5" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hrt5.gif" group-title="Hrvatska", HRT int.
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/9049
+#EXTINF:-1 tvg-id="Libertas.TV.hr" tvg-logo="http://smartntv.pro/logokanali/hrv/libertas1.png" group-title="HRVATSKA", Libertas TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33647
 
-#EXTINF:-1 tvg-id="HRT Doku" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/hr/hrtdoku.gif" group-title="Hrvatska", HRT Doku
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/73694
+#EXTINF:-1 tvg-id="Mreza Split HD" tvg-logo="https://images.seeklogo.com/logo-png/13/1/split-logo-png_seeklogo-130544.png" group-title="HRVATSKA", Mreza Split HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33646
 
-#EXTINF:-1 tvg-id="nova" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/nova.gif" group-title="Hrvatska", Nova TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/22
+#EXTINF:-1 tvg-id="N1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onqjV1uLJGuypcTneAgHLHX.png" group-title="HRVATSKA", N1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33645
 
-#EXTINF:-1 tvg-id="doma-tv" tvg-logo="http://repo.ottshow.net/pikoni/hrvatska/domatv.gif" group-title="Hrvatska", Doma
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68556
+#EXTINF:-1 tvg-id="Osjecka TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okSNH0yqxAnmRxKnl3JCARr.png" group-title="HRVATSKA", Osjecka TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33643
 
-#EXTINF:-1 tvg-id="nova-world" tvg-logo="https://repo.ottshow.net/pikoni/ikone/novaworld.gif" group-title="Hrvatska", Nova World
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45126
+#EXTINF:-1 tvg-id="OTV (jabuka Tv) HD" tvg-logo="https://cdn-0.tvprofil.com/cdn/250x250/4/img/kanali-logo/otv_plavi-logo.png" group-title="HRVATSKA", OTV (jabuka Tv) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33650
 
-#EXTINF:-1 tvg-id="Nova Family" tvg-logo="http://repo.ottshow.net/pikoni/hrvatska/novafamily.gif" group-title="Hrvatska", Nova Family
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39435
+#EXTINF:-1 tvg-id="RTL.2.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYb-FDDLcjtNYdf4qjuVeRKV-goB5kX6QIs6i3QJ9qylpg.png" group-title="HRVATSKA", RTL 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33659
 
-#EXTINF:-1 tvg-id="Nova Series" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/hr/novaseries.gif" group-title="Hrvatska", Nova Series
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72613
+#EXTINF:-1 tvg-id="RTL.Adria.hr" tvg-logo="http://45.155.90.50:8080//images/xm9cP79GrHrL_e9IpLBwsUeP_M63dGlWI--UTMCBBCmofUAUuID7NpY7HIB_F76DUleRGdYlWvIxYzg9tjYQyA.png" group-title="HRVATSKA", RTL Adria HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33657
 
-#EXTINF:-1 tvg-id="nova-plus-cinema" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/novacinema.gif" group-title="Hrvatska", Nova Cinema
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39476
+#EXTINF:-1 tvg-id="RTL.Crime.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYb3i-KHB2HBusEtgCbxl29Z50BpCPyf7bvo7N9c-fHecw.png" group-title="HRVATSKA", RTL Crime HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33658
 
-#EXTINF:-1 tvg-id="Nova Cinema 2" tvg-logo="https://repo.ottshow.net/pikoni/ikone/novacinema2.gif" group-title="Hrvatska", Nova Cinema 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45121
+#EXTINF:-1 tvg-id="RTL.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onES4hEe7HIzdKwFXseWoCR.png" group-title="HRVATSKA", RTL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33660
 
-#EXTINF:-1 tvg-id="rtl" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlhrvatska.gif" group-title="Hrvatska", RTL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/23
+#EXTINF:-1 tvg-id="RTL.Living.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYblyeECIA9a_wkBJlDWzcD20IebumZNU-KreJWfU6X2Sg.png" group-title="HRVATSKA", RTL Living HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33656
 
-#EXTINF:-1 tvg-id="rtl2" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtl2hrvatska.gif" group-title="Hrvatska", RTL 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68558
+#EXTINF:-1 tvg-id="RTL.Passion.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYZozFt-mNN9kthddnqJmv2sx2sVZXcLszX1Fx29vhnz6w.png" group-title="HRVATSKA", RTL Passion HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33655
 
-#EXTINF:-1 tvg-id="rtl-croworld" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlworld.gif" group-title="Hrvatska", RTL World
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45127
+#EXTINF:-1 tvg-id="Trend TV HD" tvg-logo="https://cdn-0.tvprofil.com/cdn/250x250/4/img/kanali-logo/TrendTV-logo_logo.png" group-title="HRVATSKA", Trend TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33640
 
-#EXTINF:-1 tvg-id="rtl-passion" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlpassion.gif" group-title="Hrvatska", RTL Passion
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1198
+#EXTINF:-1 tvg-id="TV.Zapad.hr" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp0YAZ6yhvOWchLwHmYVZJGhoHW1a3cTAr2U2TcuuK8ekM95z1tT8eoWg7YFeVqbZ6c.png" group-title="HRVATSKA", TV Zapad HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33639
 
-#EXTINF:-1 tvg-id="rtl-crime" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlkrime.gif" group-title="Hrvatska", RTL Crime
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1199
+#EXTINF:-1 tvg-id="Vinkovacka TV HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYa1OPVwWR1dY90wCQI1rNqD5qF-RcMjSGEokvIIbwUR5Q.png" group-title="HRVATSKA", Vinkovacka TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33638
 
-#EXTINF:-1 tvg-id="rtl-living" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlliving.gif" group-title="Hrvatska", RTL Living
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2502
+#EXTINF:-1 tvg-id="VTV Televizija HD" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x64/4/img/kanali-logo/vtv-logo.png" group-title="HRVATSKA", VTV Televizija HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33637
 
-#EXTINF:-1 tvg-id="rtl-adria" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtladria.gif" group-title="Hrvatska", RTL Adria
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/26431
+#EXTINF:-1 tvg-id="Z1.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okF6B91ecsY8F2ySFR7iMY-.png" group-title="HRVATSKA", Z1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33636
 
-#EXTINF:-1 tvg-id="RTL+" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/rtlplus.gif" group-title="Hrvatska", RTL+
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45113
+#EXTINF:-1 tvg-id="Zdrava TV HD" tvg-logo="https://pbs.twimg.com/profile_images/522300135435300864/DBKSoD0U_400x400.jpeg" group-title="HRVATSKA", Zdrava TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33635
 
-#EXTINF:-1 tvg-id="RTL Play" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/RTL%20Pley.gif" group-title="Hrvatska", RTL Play
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45120
+#EXTINF:-1 tvg-id="Arena Esport (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4MnzmVJdUmItQOH5PeCCvap7B_bvaFQa16vgxVke_DoV_jfE1vDv1n9-9Ytqv3Gw54.png" group-title="SPORT", Arena Esport (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33375
 
-#EXTINF:-1 tvg-id="z1" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/z1.gif" group-title="Hrvatska", Z1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1550
+#EXTINF:-1 tvg-id="Arena Fight (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGyJGxO2yHOkwmjHPNLpE41_R6pvZDrwLcBr0hyGpKa5o.png" group-title="SPORT", Arena Fight (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33374
 
-#EXTINF:-1 tvg-id="Laudato" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/laudatotv.gif" group-title="Hrvatska", Laudato
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24581
+#EXTINF:-1 tvg-id="Arena Sport (bih) HD" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/Arena_Sport_1_BiH_BA_logo.png" group-title="SPORT", Arena Sport (bih) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33369
 
-#EXTINF:-1 tvg-id="vinkovacka-tv" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/vinkovacka.gif" group-title="Hrvatska", Vinkovacka
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/551
+#EXTINF:-1 tvg-id="Arena Sport 1 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGC8BcyazGwKVhRXQ0WwaalNeKtor17HTq7qruPdT4T9M.png" group-title="SPORT", Arena Sport 1 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33360
 
-#EXTINF:-1 tvg-id="slavonska-tv" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/slavonskatv.gif" group-title="Hrvatska", Slavonska
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1176
+#EXTINF:-1 tvg-id="Arena Sport 1 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGbXkAnWve8M-mZH0c6EDNWhtvmYMsC0kHZHpIdCePJsU.png" group-title="SPORT", Arena Sport 1 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33368
 
-#EXTINF:-1 tvg-id="OTV" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/jabukatv.gif" group-title="Hrvatska", OTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4537
+#EXTINF:-1 tvg-id="Arena Sport 10 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGRVJ2egEW1XhhbzYMwMA7yYV-AGC6bJOX4AnKirnSfV0.png" group-title="SPORT", Arena Sport 10 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33351
 
-#EXTINF:-1 tvg-id="cakovec" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/srcetv.gif" group-title="Hrvatska", Zdrava Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4632
+#EXTINF:-1 tvg-id="Arena Sport 1x2 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGbXKYm2yrrd7NSnUkJuI2y-x_-X5Dw0NMf9XBHiMrkM4.png" group-title="SPORT", Arena Sport 1x2 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33370
 
-#EXTINF:-1 tvg-id="varazdinska-tv" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/vtvvarazdintv.gif" group-title="Hrvatska", VTV Varaždin
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/5015
+#EXTINF:-1 tvg-id="Arena Sport 2 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGIi3FzwXQ31TrlDSJ2AooGoZS23B2S7o2A5Y51YqxSdU.png" group-title="SPORT", Arena Sport 2 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33359
 
-#EXTINF:-1 tvg-id="rtv-hb" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/hercegbosnatv.gif" group-title="Hrvatska", Herceg Bosna
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/5017
+#EXTINF:-1 tvg-id="Arena Sport 2 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKjUUTEH1v11aNZ8ZbJxbLUbclKeqTnIqdCQ0UlXUkAgeYtfepjrAQo4PvTfp-PW63HWIAZj2-D2ActxrTyUeZII1Fg-8bWDvK5AI7lvD23s6oYMzeHgCnmvKJ6kkYkUX2n2oBokObza9b3wfecJkO7rBzX6jo8IQ8SzEOEneX6Rgw.png" group-title="SPORT", Arena Sport 2 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33367
 
-#EXTINF:-1 tvg-id="tv-jadran" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/jadrantv.gif" group-title="Hrvatska", Jadran tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/5018
+#EXTINF:-1 tvg-id="Arena Sport 3 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGFwqgghp3qHOm2wPxp06eHt-DC9ltlGji2B3EJ6i-BGI.png" group-title="SPORT", Arena Sport 3 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33358
 
-#EXTINF:-1 tvg-id="tv-dalmacija" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/hr/televizija-dalmacija.gif" group-title="Hrvatska", Televizija Dalmacija
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69879
+#EXTINF:-1 tvg-id="Arena Sport 3 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKjUUTEH1v11aNZ8ZbJxbLUbclKeqTnIqdCQ0UlXUkAgeYtfepjrAQo4PvTfp-PW63HWIAZj2-D2ActxrTyUeZIIte1jsXNFuV-Rh2AFDmIZHVlGh3aTk9ex4OpiCtCOioZT51xDzXaviDJXMq0VmS7T4TUvLKg-vA95NBmynCXiCQ.png" group-title="SPORT", Arena Sport 3 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33366
 
-#EXTINF:-1 tvg-id="sbtv" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/sbtv.gif" group-title="Hrvatska", SBTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/9125
+#EXTINF:-1 tvg-id="Arena Sport 4 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGv4PYhz3vi9TZfl1xCX06XvVZJi7hDheeXccI0btH_E4.png" group-title="SPORT", Arena Sport 4 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33357
 
-#EXTINF:-1 tvg-id="libertas-tv" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/libertastv.gif" group-title="Hrvatska", Libertas
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24582
+#EXTINF:-1 tvg-id="Arena Sport 4 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqG8SYrjMoL3JK6C4ts7PWdASv5c5CDM_j_CLKGq4oVmnA.png" group-title="SPORT", Arena Sport 4 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33365
 
-#EXTINF:-1 tvg-id="Osjecka" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/osijeckatv.gif" group-title="Hrvatska", Osjecka
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1207
+#EXTINF:-1 tvg-id="Arena Sport 5 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqG9r0AsyUVNu3121MtFjYxxdhYpapX5vwUgnb9oNf9-t8.png" group-title="SPORT", Arena Sport 5 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33356
 
-#EXTINF:-1 tvg-id="Marry TV Medugorje" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/marrytvmedugorije.gif" group-title="Hrvatska", Marry TV Medugorje
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29258
+#EXTINF:-1 tvg-id="Arena Sport 5 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKjUUTEH1v11aNZ8ZbJxbLUbclKeqTnIqdCQ0UlXUkAgeYtfepjrAQo4PvTfp-PW63HWIAZj2-D2ActxrTyUeZIIGkxvyWsYlePNvE5pefprJHxbezAX_iAkc2ZHGvEsQ0JvG7tqsrKmpfXf7BSextbqB_bAf8V-Ih9p2T6o1T9OhQ.png" group-title="SPORT", Arena Sport 5 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33364
 
-#EXTINF:-1 tvg-id="kanal-ri" tvg-logo="https://repo.ottshow.net/pikoni/sportplus/kanal-ir.gif" group-title="Hrvatska", kanalR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66467
+#EXTINF:-1 tvg-id="Arena Sport 6 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGWyZSoyevPA8uFO5rpoBl2D4mo32xZTS73WVZweXGhiQ.png" group-title="SPORT", Arena Sport 6 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33355
 
-#EXTINF:-1 tvg-id="Mreža tv Zagreb" tvg-logo="http://web.izipizi1.info/pi/mreza-zg-tv.png" group-title="Hrvatska", Mreža tv Zagreb
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39477
+#EXTINF:-1 tvg-id="Arena Sport 6 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGQRH-Gb29QLNkmG3hw1Y9z30Z5wsx-CTmtjpGpDjBAuc.png" group-title="SPORT", Arena Sport 6 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33363
 
-#EXTINF:-1 tvg-id="CroTV" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/crotv.gif" group-title="Hrvatska", CroTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67281
+#EXTINF:-1 tvg-id="Arena Sport 7 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqG60osn5t0u32V3NM3ftppjNI0IeQFtuPOgJFUy-_gaYA.png" group-title="SPORT", Arena Sport 7 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33354
 
-#EXTINF:-1 tvg-id="Trend Tv" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/hr/trend-tv.gif" group-title="Hrvatska", Trend Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69886
+#EXTINF:-1 tvg-id="Arena Sport 7 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGy1TGgfpBSptvCRlgP81A2A9Zt8g_BojveQEsJW6bR2k.png" group-title="SPORT", Arena Sport 7 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33362
 
-#EXTINF:-1 tvg-id="Tv Zapad" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/hr/tvz.gif" group-title="Hrvatska", Tv Zapad
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69895
+#EXTINF:-1 tvg-id="Arena Sport 8 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqG02hlQsturFgx3ylI0L31bJ6w-uyiGzhfhYpxWoViIpY.png" group-title="SPORT", Arena Sport 8 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33353
 
-#EXTINF:-1 tvg-id="Prigorska Tv" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/hr/prigorska-tv.gif" group-title="Hrvatska", Prigorska Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69903
+#EXTINF:-1 tvg-id="Arena Sport 8 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGGkGN5m9-CtanMf0YFiYfpM2A9T4UBkEjNIpi6QJXkes.png" group-title="SPORT", Arena Sport 8 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33361
 
-#EXTINF:-1 tvg-id="Tv Sibenik" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/hr/tv-sibenik.gif" group-title="Hrvatska", Tv Sibenik
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71763
+#EXTINF:-1 tvg-id="Arena Sport 9 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGGAz-Ka8jQ2KTO03U9Adl5JFos180sCCBIxIxCtTWtvc.png" group-title="SPORT", Arena Sport 9 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33352
 
-#EXTINF:-1 tvg-id="aurora-tv" tvg-logo="noimage.png" group-title="Hrvatska", Aurora TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/78934
+#EXTINF:-1 tvg-id="Arena Sport Premium 1 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqG1R2g3ZTEV4rQxGRaaIhUVyXLNTgGTr9a4jgV025L8xo.png" group-title="SPORT", Arena Sport Premium 1 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33373
 
-#EXTINF:-1 tvg-id="Nova Cinema 4K" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/hrvatska/novacinema4k.gif" group-title="Hrvatska", Nova Cinema 4K
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69176
+#EXTINF:-1 tvg-id="Arena Sport Premium 2 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGawm9Fs_OpO59jDlt0dJjsexBCqM2BJvJJ2-QiQ2vma0.png" group-title="SPORT", Arena Sport Premium 2 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33372
 
-#EXTINF:-1 tvg-id="eurosport" tvg-logo="http://repo.ottshow.net/pikoni/sport/eurosport1.gif" group-title="Sport", Eurosport 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66
+#EXTINF:-1 tvg-id="Arena Sport Premium 3 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Pb_o_waRXzCT5Fx_BD_dqGzL7y7blbQRfkgxe_aFLTVNZ7YUdEjWU7glqO_bJj0Vw.png" group-title="SPORT", Arena Sport Premium 3 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33371
 
-#EXTINF:-1 tvg-id="eurosport2" tvg-logo="http://repo.ottshow.net/pikoni/sport/eurosport2.gif" group-title="Sport", Eurosport 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67
+#EXTINF:-1 tvg-id="Eurosport 1 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDkyRXceMjCi6xLZAH2FQuyB37g2K4iBKpqoXo4ejBat5A.png" group-title="SPORT", Eurosport 1 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33350
 
-#EXTINF:-1 tvg-id="sport-klub-hd" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklubhd.gif" group-title="Sport", Sport Klub
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/34330
+#EXTINF:-1 tvg-id="Eurosport 2 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhpYvgqkDO9TlzVRXq1UeYH2zo0wU95ypriGPFrUpypsXWaSGwUtn9mOcarEvSnV_uufbpicBbaLiKW3VMt2aciQNkxNsTnyHc2fcQHozAinrZODdHGWxUq9tSS03QZntFShdMCHcvaO4UXz-PAPiEX.png" group-title="SPORT", Eurosport 2 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33349
 
-#EXTINF:-1 tvg-id="sport-klub" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub1hd.gif" group-title="Sport", Sport Klub 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39321
+#EXTINF:-1 tvg-id="MOJA TV Premier LIGA (bih) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDlb4Yp56y5eIECm_Wj-veV6.png" group-title="SPORT", MOJA TV Premier LIGA (bih) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33346
 
-#EXTINF:-1 tvg-id="sportklub-plus-rs" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub2hd.gif" group-title="Sport", Sport Klub 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62
+#EXTINF:-1 tvg-id="NOVA Sport (bih) HD" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/48/11/novasporthd_logo_16_9_light_384x216_c4f3c575_8f99_4eb5_8082_4376d8ad0e42.png" group-title="SPORT", NOVA Sport (bih) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33345
 
-#EXTINF:-1 tvg-id="sportklub-plus-prime-srbija" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub3hd.gif" group-title="Sport", Sport Klub 3
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/64
+#EXTINF:-1 tvg-id="NOVA Sport (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhpYvgqkDO9TlzVRXq1UeYH2zo0wU95ypriGPFrUpypsXWaSGwUtn9mOcarEvSnV_sVDR0XtW7X3Pgb5VRmb5S-zy632sYuYbYlF7LacxMu8lttIV15-Ux3cncjGt0PvaKC2fdzboTblbbJGfkee3uM.png" group-title="SPORT", NOVA Sport (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33344
 
-#EXTINF:-1 tvg-id="sportklub-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub1hdhr.gif" group-title="Sport", Sport Klub 1 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39318
+#EXTINF:-1 tvg-id="Sport KLUB 1 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRgBWmHHBrGbUKmW2NVLZcqq.png" group-title="SPORT", Sport KLUB 1 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33332
 
-#EXTINF:-1 tvg-id="sportklub-plus-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub2hdhr.gif" group-title="Sport", Sport Klub 2 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/33
+#EXTINF:-1 tvg-id="Sport KLUB 1 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDmlX9iAEmVeti6JpPPpa_xR.png" group-title="SPORT", Sport KLUB 1 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33341
 
-#EXTINF:-1 tvg-id="sportklub-plus-prime-srbija" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub3hdhr.gif" group-title="Sport", Sport Klub 3 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/34
+#EXTINF:-1 tvg-id="Sport KLUB 2 (cro) HD" tvg-logo="https://i.imgur.com/zW2TAq9.png" group-title="SPORT", Sport KLUB 2 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33331
 
-#EXTINF:-1 tvg-id="sport-klub-si" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub1hdslo.gif" group-title="Sport", Sport Klub 1 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29776
+#EXTINF:-1 tvg-id="Sport KLUB 2 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDlxop9V72bituFs1ld41i8I.png" group-title="SPORT", Sport KLUB 2 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33340
 
-#EXTINF:-1 tvg-id="sport-klub-plus-si" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub2hdslo.gif" group-title="Sport", Sport Klub 2 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29777
+#EXTINF:-1 tvg-id="Sport KLUB 3 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRhkN23SqpOkXYd0LXInxU21.png" group-title="SPORT", Sport KLUB 3 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33330
 
-#EXTINF:-1 tvg-id="sportklub-plus-prime-srbija" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub3slohd.gif" group-title="Sport", Sport Klub 3 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29779
+#EXTINF:-1 tvg-id="Sport KLUB 3 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDmmIqe-rTOuqPD5Or1Jnfug.png" group-title="SPORT", Sport KLUB 3 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33339
 
-#EXTINF:-1 tvg-id="sport-klub-4" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub4.gif" group-title="Sport", Sport Klub 4
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/205
+#EXTINF:-1 tvg-id="Sport KLUB 4 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRi7NbtBWJC0aryhaOcg4QG1.png" group-title="SPORT", Sport KLUB 4 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33329
 
-#EXTINF:-1 tvg-id="sport-klub-5" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub5.gif" group-title="Sport", Sport Klub 5
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1202
+#EXTINF:-1 tvg-id="Sport KLUB 4 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDk1XMRdU_P-1axVBoErSAO1.png" group-title="SPORT", Sport KLUB 4 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33338
 
-#EXTINF:-1 tvg-id="sport-klub-6" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportklub6.gif" group-title="Sport", Sport Klub 6
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1626
+#EXTINF:-1 tvg-id="Sport KLUB 5 (cro) HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRiIE5Z60XhtOuwwLmQOQG82.png" group-title="SPORT", Sport KLUB 5 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33328
 
-#EXTINF:-1 tvg-id="sport-klub-7" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/sk7.gif" group-title="Sport", Sport Klub 7
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69870
+#EXTINF:-1 tvg-id="Sport KLUB 5 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TJVridEGLfsX6q5BDQpMQDkKvlWvGKfO8A2MUgyJpINE.png" group-title="SPORT", Sport KLUB 5 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33337
 
-#EXTINF:-1 tvg-id="sport-klub-8" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/sk8.gif" group-title="Sport", Sport Klub 8
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69871
+#EXTINF:-1 tvg-id="Sport KLUB 6 (cro) HD" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/sk_6.png" group-title="SPORT", Sport KLUB 6 (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33327
 
-#EXTINF:-1 tvg-id="sport-klub-9" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/sk9.gif" group-title="Sport", Sport Klub 9
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69872
+#EXTINF:-1 tvg-id="Sport KLUB 6 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgebka6_kdnmf8DnvMyKMhHvAwtjZgZY-0ojmgwqZTErLOPOmHOJ9kLGN1pQXtpq3f4tofzImB__YXrJBZYNwHxfQJN1yo_wNqY_gnNLFG-SVFsmHk5jIYg3UcEC1yVy-p00GgPqg7gbcJDTkar04Pr.png" group-title="SPORT", Sport KLUB 6 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33336
 
-#EXTINF:-1 tvg-id="sport-klub-10" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/sk10.gif" group-title="Sport", Sport Klub 10
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69873
+#EXTINF:-1 tvg-id="Sport KLUB 7 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WFq1-HYJj9MuievrFvosO-hHLIiNuA-2Grk2CKYzpgA1w.png" group-title="SPORT", Sport KLUB 7 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33335
 
-#EXTINF:-1 tvg-id="arena-sport-1-premium-bih" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium1.gif" group-title="Sport", Arena Premium 1 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67283
+#EXTINF:-1 tvg-id="Sport KLUB 8 (srb) HD" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WFq1-HYJj9MuievrFvosO-hHLIiNuA-2Grk2CKYzpgA1w.png" group-title="SPORT", Sport KLUB 8 (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33334
 
-#EXTINF:-1 tvg-id="arena-sport-2-premium-bih" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium2.gif" group-title="Sport", Arena Premium 2 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67284
+#EXTINF:-1 tvg-id="Sport KLUB Esport (srb) HD" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/sk_esports-logo.png" group-title="SPORT", Sport KLUB Esport (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33343
 
-#EXTINF:-1 tvg-id="arena-sport-3-premium-bih" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium3.gif" group-title="Sport", Arena Premium 3 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67285
+#EXTINF:-1 tvg-id="Sport KLUB Fight (cro) HD" tvg-logo="https://cdn-0.tvprofil.com/cdn/250x250/4/img/kanali-logo/SK_Fight_HR_logo.png" group-title="SPORT", Sport KLUB Fight (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33348
 
-#EXTINF:-1 tvg-id="arena-sport-1-premium" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium1.gif" group-title="Sport", Arena Premium 1 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39440
+#EXTINF:-1 tvg-id="Sport KLUB GOLF HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRhKGNPRsGO-MuB24yeQdehU.png" group-title="SPORT", Sport KLUB GOLF HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33326
 
-#EXTINF:-1 tvg-id="arena-sport-2-premium" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium2.gif" group-title="Sport", Arena Premium 2 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39441
+#EXTINF:-1 tvg-id="Sport KLUB HD (srb)" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4NdytEhMI28vXslaYoo3Kf0Rkr-Hw9xt_kAaJhrEqe5RQ.png" group-title="SPORT", Sport KLUB HD (srb)
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33342
 
-#EXTINF:-1 tvg-id="arena-sport-3-premium" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium3.gif" group-title="Sport", Arena Premium 3 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39439
+#EXTINF:-1 tvg-id="Sport TV 1 (slo) HD" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530BWm8wOsitogBuIkA5S9IssaehedvKyHNKs96MRaCisT.png" group-title="SPORT", Sport TV 1 (slo) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33322
 
-#EXTINF:-1 tvg-id="arena-sport-1-premium-si" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenapremium1.gif" group-title="Sport", Arena Premium 1 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62594
+#EXTINF:-1 tvg-id="Sport TV 3 (slo) HD" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530BtcVrmed-4KBalwRWrC8tzfi9BHol_aUp1O80eDLEWB.png" group-title="SPORT", Sport TV 3 (slo) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33320
 
-#EXTINF:-1 tvg-id="arena-sport-1-ba" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport1hdbih.gif" group-title="Sport", Arena Sport 1 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/128
+#EXTINF:-1 tvg-id="Sportska TV (cro) HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp0YAZ6yhvOWchLwHmYVZJGh3qd0eU3EyB8Vx7lGbbxlxn6lm6zd6U9Zgdj-4XNmCnI.png" group-title="SPORT", Sportska TV (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33325
 
-#EXTINF:-1 tvg-id="arena-sport-2-bih" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport2hd.gif" group-title="Sport", Arena Sport 2 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29
+#EXTINF:-1 tvg-id="TV Partizan (srb) HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG649rv6AAX7ldQAWNi5Wyemp1eow_t7vDhUkc9MTShPmzsvHz35pWlPWx-jf-_onig.png" group-title="SPORT", TV Partizan (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33324
 
-#EXTINF:-1 tvg-id="arena-sport-3-bih" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport3hd.gif" group-title="Sport", Arena Sport 3 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30
+#EXTINF:-1 tvg-id="Zvezda TV (srb) HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGwRZM34_xTF9IxOoFoX8qCfoc-e_3T0PkmqzIPeekWxI.png" group-title="SPORT", Zvezda TV (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33323
 
-#EXTINF:-1 tvg-id="tv-arena-sport-4" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport4hd.gif" group-title="Sport", Arena Sport 4 BiH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/31
+#EXTINF:-1 tvg-id="BabyTV.rs" tvg-logo="http://playfacil.net:80/images/f9c5bd779f169992e1f8635bdcab1efa.png" group-title="DJECA", BABY TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33409
 
-#EXTINF:-1 tvg-id="tv-arena-sport-1-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/aenasport1hrhd.gif" group-title="Sport", Arena Sport 1 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/27
+#EXTINF:-1 tvg-id="Blejz I Cudovisne Masine (srb) HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", Blejz I Cudovisne Masine (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33391
 
-#EXTINF:-1 tvg-id="tv-arena-sport-2-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport2hdhr.gif" group-title="Sport", Arena Sport 2 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/192
+#EXTINF:-1 tvg-id="Cartoon.Network.hr" tvg-logo="https://1000logos.net/wp-content/uploads/2016/10/Cartoon-Network-Logo-500x333.png" group-title="DJECA", Cartoon Network HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33408
 
-#EXTINF:-1 tvg-id="tv-arena-sport-3-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport3hdhr.gif" group-title="Sport", Arena Sport 3 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/193
+#EXTINF:-1 tvg-id="Comedy Central Extra HD" tvg-logo="http://foviptv.link:8080/poland-logo/comedy-central-deutschland-us-de.png" group-title="DJECA", Comedy Central Extra HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33407
 
-#EXTINF:-1 tvg-id="arena-sport-4-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasporthrhd4.gif" group-title="Sport", Arena Sport 4 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/194
+#EXTINF:-1 tvg-id="Disney.Channel.hr" tvg-logo="https://i.c.dk/tvicons/db19_disney_channel_large.png" group-title="DJECA", Disney Channel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33406
 
-#EXTINF:-1 tvg-id="arena-sport-5-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasporthrhd5.gif" group-title="Sport", Arena Sport 5 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/645
+#EXTINF:-1 tvg-id="Duck.TV.hr" tvg-logo="https://e7.pngegg.com/pngimages/447/760/png-clipart-duck-tv-television-channel-logo-television-show-others-thumbnail.png" group-title="DJECA", DUCK TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33404
 
-#EXTINF:-1 tvg-id="arena-sport-6-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasporthdhr6.gif" group-title="Sport", Arena Sport 6 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/37928
+#EXTINF:-1 tvg-id="Hayatovci.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olZVyXhS1nMGyuo5vJh5pwo.png" group-title="DJECA", Hayatovci HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33403
 
-#EXTINF:-1 tvg-id="arena-sport-7-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport7hrhd.gif" group-title="Sport", Arena Sport 7 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35185
+#EXTINF:-1 tvg-id="Looney Tunes TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/6/6d/Looney_Tunes_Logo.png" group-title="DJECA", Looney Tunes TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33402
 
-#EXTINF:-1 tvg-id="arena-sport-8-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport8hrhd.gif" group-title="Sport", Arena Sport 8 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35186
+#EXTINF:-1 tvg-id="MASA I MEDO (bih) HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Masha_and_The_Bear_logo.png" group-title="DJECA", MASA I MEDO (bih) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33401
 
-#EXTINF:-1 tvg-id="arena-sport-9-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport9hrhd.gif" group-title="Sport", Arena Sport 9 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35187
+#EXTINF:-1 tvg-id="MASA I Medved (srb) HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", MASA I Medved (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33400
 
-#EXTINF:-1 tvg-id="arena-sport-10-hr" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport10hrhd.gif" group-title="Sport", Arena Sport 10 HR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35188
+#EXTINF:-1 tvg-id="MiniTV.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olCOV74gIuZhGSeZDwQv2J_.png" group-title="DJECA", MINI TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33399
 
-#EXTINF:-1 tvg-id="tv-arena-sport-1" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport1.gif" group-title="Sport", Arena Sport 1 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/28
+#EXTINF:-1 tvg-id="Minimax.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onMy9DykCCUfEsj_bD3s43k.png" group-title="DJECA", Minimax HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33398
 
-#EXTINF:-1 tvg-id="tv-arena-sport-2" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport2.gif" group-title="Sport", Arena Sport 2 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1043
+#EXTINF:-1 tvg-id="Nick.Jr.hr" tvg-logo="https://ophion.feralhosting.com/epg/logos/UK/NickJr.uk.png" group-title="DJECA", NICK JR HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33394
 
-#EXTINF:-1 tvg-id="tv-arena-sport-3" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport3.gif" group-title="Sport", Arena Sport 3 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1044
+#EXTINF:-1 tvg-id="Nickelodeon.HD.rs" tvg-logo="https://p.teve.win/logos/nickelodeon.png" group-title="DJECA", Nickelodeon HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33393
 
-#EXTINF:-1 tvg-id="tv-arena-sport-4" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasport4.gif" group-title="Sport", Arena Sport 4 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1045
+#EXTINF:-1 tvg-id="Patrolne SAPE (srb) HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", Patrolne SAPE (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33390
 
-#EXTINF:-1 tvg-id="Arena Sport 5 SR" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasporthrhd5.gif" group-title="Sport", Arena Sport 5 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66258
+#EXTINF:-1 tvg-id="PEPA Prase (srb) HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", PEPA Prase (srb) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33392
 
-#EXTINF:-1 tvg-id="Arena Sport 6 SR" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenasporthdhr6.gif" group-title="Sport", Arena Sport 6 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66259
+#EXTINF:-1 tvg-id="Pikaboo HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okehXLBJKTTSMuHy9rIamC9.png" group-title="DJECA", Pikaboo HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33388
 
-#EXTINF:-1 tvg-id="Arena Sport 7 SR" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/SPORT/ARENASPORT7.gif" group-title="Sport", Arena Sport 7 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70657
+#EXTINF:-1 tvg-id="Pink.Kids.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okpr502lj_DOS9NS3AjfKmP.png" group-title="DJECA", PINK KIDS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33386
 
-#EXTINF:-1 tvg-id="Arena Sport 8 SR" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/SPORT/ARENASPORT8.gif" group-title="Sport", Arena Sport 8 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70658
+#EXTINF:-1 tvg-id="PINK Panter TV HD" tvg-logo="noimage.png" group-title="DJECA", PINK Panter TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33387
 
-#EXTINF:-1 tvg-id="arena-sport-9-rs" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/SPORT/ARENASPORT9.gif" group-title="Sport", Arena Sport 9 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70659
+#EXTINF:-1 tvg-id="Pink.Super.Kids.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol2waKZvLSka_kJwHEELjqC.png" group-title="DJECA", PINK Super KIDS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33385
 
-#EXTINF:-1 tvg-id="arena-sport-10-rs" tvg-logo="https://repo.ottshow.net/pikoni/sport/srbarena%2010.gif" group-title="Sport", Arena Sport 10 SR
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70660
+#EXTINF:-1 tvg-id="Pocoyo (cro) HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", Pocoyo (cro) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33389
 
-#EXTINF:-1 tvg-id="arena-sport-1-si" tvg-logo="https://repo.ottshow.net/pikoni/sport/arenasport1.gif" group-title="Sport", Arena Sport 1 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62590
+#EXTINF:-1 tvg-id="RTL.Kockica.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omvxEquRf8A8nyDbqAjptky.png" group-title="DJECA", RTL Kockica HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33384
 
-#EXTINF:-1 tvg-id="arena-sport-2-si" tvg-logo="https://repo.ottshow.net/pikoni/sport/arenasport2.gif" group-title="Sport", Arena Sport 2 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62591
+#EXTINF:-1 tvg-id="Teslavision KIDS HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", Teslavision KIDS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33381
 
-#EXTINF:-1 tvg-id="arena-sport-3-si" tvg-logo="https://repo.ottshow.net/pikoni/sport/arenasport3.gif" group-title="Sport", Arena Sport 3 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62592
+#EXTINF:-1 tvg-id="Teslavision Uspavanke 24/7 HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="DJECA", Teslavision Uspavanke 24/7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33380
 
-#EXTINF:-1 tvg-id="arena-sport-4-si" tvg-logo="https://repo.ottshow.net/pikoni/sport/arenasport4.gif" group-title="Sport", Arena Sport 4 SL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/62593
+#EXTINF:-1 tvg-id="TNT KIDS HD" tvg-logo="http://smartntv.pro/logokanali/kids/tnttt.png" group-title="DJECA", TNT KIDS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33379
 
-#EXTINF:-1 tvg-id="arena-esport" tvg-logo="http://repo.ottshow.net/pikoni/sport/Arena%20ESport.gif" group-title="Sport", Arena ESport
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/36410
+#EXTINF:-1 tvg-id="TOM & Jerry Channel HD" tvg-logo="https://e7.pngegg.com/pngimages/844/795/png-clipart-tom-and-jerry-cartoon-logo-jerry-mouse-tom-cat-tom-and-jerry-tom-and-jerry-television-animals-thumbnail.png" group-title="DJECA", TOM & Jerry Channel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33378
 
-#EXTINF:-1 tvg-id="arena-sport-1x2" tvg-logo="https://repo.ottshow.net/pikoni/sport/arena1x2.gif" group-title="Sport", Arena Sport 1x2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66260
+#EXTINF:-1 tvg-id="24Kitchen.hr" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WFdwN8xWxVB_2Spg2B7ekFBP9f0C6s5cNBxisfm50j25w.png" group-title="DOKU", 24 Kitchen HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33472
 
-#EXTINF:-1 tvg-id="Nova Sport HD" tvg-logo="noimage.png" group-title="Sport", Nova Sport HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/79936
+#EXTINF:-1 tvg-id="Agro.TV.rs" tvg-logo="https://cdn-0.tvprofil.com/cdn/200x200/4/img/kanali-logo/agrotv_logo-1.png" group-title="DOKU", AGRO TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33471
 
-#EXTINF:-1 tvg-id="sport-tv-1" tvg-logo="http://repo.ottshow.net/pikoni/sport/Sport1slo.gif" group-title="Sport", Sport SLO 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/206
+#EXTINF:-1 tvg-id="Animal Planet HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgebka6_kdnmf8DnvMyKMhHvAwtjZgZY-0ojmgwqZTErLOPOmHOJ9kLGN1pQXtpq3ctz81epy5x72TzZw4tElFZMcZxlZfwUq51R3rXORXHhigMNsICHr-Qst6DMxyHVvAIPjXHoqCknhxnCwuMyaGA.png" group-title="DOKU", Animal Planet HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33470
 
-#EXTINF:-1 tvg-id="sport-tv-2" tvg-logo="http://repo.ottshow.net/pikoni/sport/spotslo2.gif" group-title="Sport", Sport SLO 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/207
+#EXTINF:-1 tvg-id="BBC.Earth.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olhk_3JGw2EOj585nzAKML3.png" group-title="DOKU", BBC Earth HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33469
 
-#EXTINF:-1 tvg-id="stv3" tvg-logo="http://repo.ottshow.net/pikoni/sport/sportslo3.gif" group-title="Sport", Sport SLO 3
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/208
+#EXTINF:-1 tvg-id="Crime.and.Investigation.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WEYBhyHAHaJPzYnLSZuw0IYg0fYFqWnTa1-65Uk9pQQyg.png" group-title="DOKU", Crime & Investigation HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33466
 
-#EXTINF:-1 tvg-id="maxsport-1" tvg-logo="https://repo.ottshow.net/pikoni/ikone/maxsport.gif" group-title="Sport", MAXSport 1 SD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71739
+#EXTINF:-1 tvg-id="Da.Vinci.Learning.rs" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_QuwkaxTEqqAZhzsKevcrGCdKQYlUfX6a9bGxcVDsO7Rqw.png" group-title="DOKU", DA Vinci Learning HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33465
 
-#EXTINF:-1 tvg-id="maxsport-1" tvg-logo="https://repo.ottshow.net/pikoni/ikone/maxsport.gif" group-title="Sport", MAXSport 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2496
+#EXTINF:-1 tvg-id="Discovery.Channel.hr" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG0iWGhz9fEVYMtCag17yOB4PF-C3pLghW3X5m4pgc8hg.png" group-title="DOKU", Discovery Channel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33464
 
-#EXTINF:-1 tvg-id="maxsport-2" tvg-logo="https://repo.ottshow.net/pikoni/ikone/maxsport2.gif" group-title="Sport", MAXSport 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/61224
+#EXTINF:-1 tvg-id="Discovery.Science.br" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG3_dnS2FxaKHR9vd8ADvGgXRSsmppjcmTO8El0sNAYdA.png" group-title="DOKU", Discovery Science HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33463
 
-#EXTINF:-1 tvg-id="Hajduk TV" tvg-logo="noimage.png" group-title="Sport", Hajduk TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/83182
+#EXTINF:-1 tvg-id="Doku.TV.HD.hr" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_QvYZ6VUh8TijGH08LJIwmCV.png" group-title="DOKU", DOKU TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33461
 
-#EXTINF:-1 tvg-id="city-tv" tvg-logo="http://repo.ottshow.net/pikoni/sport/citytv.gif" group-title="Sport", City TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29606
+#EXTINF:-1 tvg-id="DOX.TV.hr" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNxt3u8PsaKUr-eWdyghEsp3FN0R4LYKJ-nGofLSd9HKoKA3JhjFF77LlG5Qhk-VYaKJVno6WawLgeNBMtlhbczk.png" group-title="DOKU", DOX TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33462
 
-#EXTINF:-1 tvg-id="sportska-televizija" tvg-logo="http://repo.ottshow.net/pikoni/sport/sptv.gif" group-title="Sport", SPTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/12622
+#EXTINF:-1 tvg-id="E! Entertainment HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/E%21_HD_logo.jpg" group-title="DOKU", E! Entertainment HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33460
 
-#EXTINF:-1 tvg-id="sos" tvg-logo="http://repo.ottshow.net/pikoni/sport/sostv.gif" group-title="Sport", SOS Kanal
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/204
+#EXTINF:-1 tvg-id="FOOD Network HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_QucZ1xumyTBtOsWSaVrVDAgfc9_I2evW87uRTKRm8y7xg.png" group-title="DOKU", FOOD Network HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33459
 
-#EXTINF:-1 tvg-id="Zvezda Tv" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/zvezda-tv.gif" group-title="Sport", Zvezda Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69875
+#EXTINF:-1 tvg-id="History Channel 2 HD" tvg-logo="http://smartntv.pro/logokanali/docu/h222.png" group-title="DOKU", History Channel 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33457
 
-#EXTINF:-1 tvg-id="htv1" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/sport/partizan-tv.gif" group-title="Sport", Tv Partizan
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69874
+#EXTINF:-1 tvg-id="History Channel HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhpYvgqkDO9TlzVRXq1UeYHpUVylfJcolM0WfgFE8IqWXnE9sdswFtr8Gv29k-IMAY90ejwdGF6HTQdnpPoO_yjCWQTmOhVygy1idhN-jM9cZDxelAaXPx0Wn3hG4urRvdIMx0m6TJBv7XHfxVI4bzm.png" group-title="DOKU", History Channel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33458
 
-#EXTINF:-1 tvg-id="fight-klub-hd" tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/skgolf.gif" group-title="Sport", Sport Klub Golf
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68481
+#EXTINF:-1 tvg-id="ID Discovery / Investigation Discovery HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo_id.png" group-title="DOKU", ID Discovery / Investigation Discovery HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33456
 
-#EXTINF:-1 tvg-id="Sport Klub Fight" tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/skfight.gif" group-title="Sport", Sport Klub Fight
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68480
+#EXTINF:-1 tvg-id="Kanal.6.ba" tvg-logo="https://w7.pngwing.com/pngs/85/814/png-transparent-kanali-6-television-channel-kanal-6-star-tv-others-television-text-trademark.png" group-title="DOKU", Kanal 6 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33455
 
-#EXTINF:-1 tvg-id="arena-fight" tvg-logo="http://repo.ottshow.net/pikoni/sport/arenafight.gif" group-title="Sport", Arena Fight
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30491
+#EXTINF:-1 tvg-id="LOV I Ribolov HD" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG0iWGhz9fEVYMtCag17yOBjArpuplmvt_1kKpQ9zRdDw.png" group-title="DOKU", LOV I Ribolov HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33454
 
-#EXTINF:-1 tvg-id="fight-network" tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/fightnettwork.gif" group-title="Sport", Fight Network
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/61
+#EXTINF:-1 tvg-id="NAT GEO WILD HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_Qul_9dfW75W-nXvnSfqAUhHhHD1Rqb01UMlSCWmIcDSTA.png" group-title="DOKU", NAT GEO WILD HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33453
 
-#EXTINF:-1 tvg-id="Baby TV" tvg-logo="http://repo.ottshow.net/pikoni/kids/babytv.gif" group-title="Kids", Baby TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/40217
+#EXTINF:-1 tvg-id="TLC.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgebka6_kdnmf8DnvMyKMhHvAwtjZgZY-0ojmgwqZTErLOPOmHOJ9kLGN1pQXtpq3dqyaHo29lgH7pvDFDvb1TISzharJKtza8nG4QZGAd8JKs1Gr-WpCPR__yqJcg3eUxeyYfiVQi1NMtoDJb0X76z.png" group-title="DOKU", TLC HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33451
 
-#EXTINF:-1 tvg-id="minimax" tvg-logo="http://repo.ottshow.net/pikoni/kids/minimax.gif" group-title="Kids", Minimax
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/93
+#EXTINF:-1 tvg-id="Travel.Channel.HD.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiPNRhNR8XehlVJK8UCzEG8f2dVyVWeQAjCV-R9Scg42JE9E-pes2xkPfOINEyy2OQM4RdvAApp3LEQXxYlh4kM--nmlGH5cTJzcp1xzWxDZGFRQ0uG-LLmwtGMEj8_T_U3yvaxTQ87VC9X2YX5I6kH.png" group-title="DOKU", Travel Channel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33450
 
-#EXTINF:-1 tvg-id="Mini Tv" tvg-logo="http://repo.ottshow.net/pikoni/kids/minitv.gif" group-title="Kids", Mini Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/265
+#EXTINF:-1 tvg-id="Viasat Explorer HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgebka6_kdnmf8DnvMyKMhHvAwtjZgZY-0ojmgwqZTErLOPOmHOJ9kLGN1pQXtpq3e-TVr0y-S1meld5e0cFyUGFQ5mFXjhSbwWhfTKyGS2epg5DYij1rR7l18g8n4wukA8v3qLWws_V3HJHbA5paAm.png" group-title="DOKU", Viasat Explorer HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33449
 
-#EXTINF:-1 tvg-id="nick-jr" tvg-logo="https://repo.ottshow.net/pikoni/Ikone45/nickjrhr.gif" group-title="Kids", Nick Jr Hr.
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25986
+#EXTINF:-1 tvg-id="Viasat.History.hr" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_QsNggCl77nITb2qWL41XxKPgm1PO4aD2mSS03GTEZr5QQ.png" group-title="DOKU", Viasat History HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33448
 
-#EXTINF:-1 tvg-id="nick-jr" tvg-logo="http://repo.ottshow.net/pikoni/kids/nickjr.gif" group-title="Kids", Nick Jr
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68475
+#EXTINF:-1 tvg-id="Viasat.Nature.hr" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TGvVemwXOZ3fT6xVulGU_QvY3PlE0ylgs9VAjPtH1NsvoluR9kvELIk8LiQAvKwT7w.png" group-title="DOKU", Viasat Nature HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33447
 
-#EXTINF:-1 tvg-id="Nicktoons Hr." tvg-logo="http://repo.ottshow.net/pikoni/kids/juniorde.gif" group-title="Kids", Nicktoons Hr.
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71269
+#EXTINF:-1 tvg-id="AMC.HD.hr" tvg-logo="http://zenplay.club:80/images/970fd4a37554c8e2229b0e660999c7dc.png" group-title="FILM", AMC HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33533
 
-#EXTINF:-1 tvg-id="Nicktoons" tvg-logo="http://repo.ottshow.net/pikoni/kids/juniorde.gif" group-title="Kids", Nicktoons
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/40979
+#EXTINF:-1 tvg-id="AXN.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok4T7pQXDfHBEPUl3ruPTdj.png" group-title="FILM", AXN HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33532
 
-#EXTINF:-1 tvg-id="Nickelodeon Hr." tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/nicklodeonhr.gif" group-title="Kids", Nickelodeon Hr.
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25987
+#EXTINF:-1 tvg-id="AXN.Spin.hr" tvg-logo="http://bigbosstv.live:8080/images/7ZBDG6D_cuZyqTZJQ3j3JFzaAhUWBI1xSPk7zacEbigS0wrN86uyUZUjaNBwV9g2gOE5fxoKVNea1FLwDNnFCuEWC-2Qj_m-Z6ivhSLnuS3myXyJ2XcHsxJu-53R84hdXZu0T44FtevGkJU4BnodPQ.png" group-title="FILM", AXN SPIN HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33531
 
-#EXTINF:-1 tvg-id="nickelodeon" tvg-logo="http://repo.ottshow.net/pikoni/kids/nickeleodon.gif" group-title="Kids", Nickelodeon
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68476
+#EXTINF:-1 tvg-id="Cinemania.HD.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WFiHHZW6xCwuXOH92WltwVBgwCZfeofbpPgvgXr_bNyIQ.png" group-title="FILM", Cinemania HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33530
 
-#EXTINF:-1 tvg-id="Cartoon Network Hr." tvg-logo="https://repo.ottshow.net/pikoni/kids/cartonnettwork.gif" group-title="Kids", Cartoon Network Hr.
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71267
+#EXTINF:-1 tvg-id="Cinemax 1 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYabdXlSYhaixIgjHbRfty86M8Zh6rissFNpCnNdfb2aTQ.png" group-title="FILM", Cinemax 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33529
 
-#EXTINF:-1 tvg-id="cartoon-network" tvg-logo="https://repo.ottshow.net/pikoni/kids/cartonnettwork.gif" group-title="Kids", Cartoon Network
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71113
+#EXTINF:-1 tvg-id="Cinemax.2.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om41ApvEOpg9D0ELUP2BqEd.png" group-title="FILM", Cinemax 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33528
 
-#EXTINF:-1 tvg-id="Tnt Kids" tvg-logo="http://repo.ottshow.net/pikoni/kids/pikaboo.gif" group-title="Kids", Tnt Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66257
+#EXTINF:-1 tvg-id="Cinestar Action HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYXblGe5paYr1_eYtFZYta99517pbbB9FCD4yQIrFJrkw.png" group-title="FILM", Cinestar Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33527
 
-#EXTINF:-1 tvg-id="pink-kids" tvg-logo="http://repo.ottshow.net/pikoni/kids/pinkkids.gif" group-title="Kids", Pink Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/266
+#EXTINF:-1 tvg-id="Cinestar Comedy HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKg-sh7FI2bnk2GD0zTtSMz3jnXAydkLgofNlMojmfBMXyhqjLGc4loXlBUDUj4HX9SEkyYWQxMD-8iDdVv6Ve8CJ-P5TVSGkd__2oOBxOymR74oBFc9Uyg3M3-WQauPGt5--jXysrFI27mUo_GeY5If.png" group-title="FILM", Cinestar Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33526
 
-#EXTINF:-1 tvg-id="pink-super-kids" tvg-logo="https://repo.ottshow.net/pikoni/ikone45345/pinksuperkids.gif" group-title="Kids", Pink Super Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71270
+#EXTINF:-1 tvg-id="Cinestar Fantasy HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYh6Ob_kZGGlYxsmhSKfHxK_VLL94dUzKEwvgd6017ogw.png" group-title="FILM", Cinestar Fantasy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33525
 
-#EXTINF:-1 tvg-id="Kazbuka" tvg-logo="https://repo.ottshow.net/pikoni/konacno/Kids/kazbuka.gif" group-title="Kids", Kazbuka
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71116
+#EXTINF:-1 tvg-id="Cinestar Premiere 1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okCEctJSiXflgEVOxbBuXKR.png" group-title="FILM", Cinestar Premiere 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33524
 
-#EXTINF:-1 tvg-id="pikaboo" tvg-logo="http://repo.ottshow.net/pikoni/kids/pikaboo.gif" group-title="Kids", Pikaboo
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/3854
+#EXTINF:-1 tvg-id="Cinestar Premiere 2 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olW0hGnBaaIXHwwNsq0zbAA.png" group-title="FILM", Cinestar Premiere 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33523
 
-#EXTINF:-1 tvg-id="Toon Kids" tvg-logo="http://repo.ottshow.net/pikoni/kids/orlandokids.gif" group-title="Kids", Toon Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/8858
+#EXTINF:-1 tvg-id="CineStar.TV.2.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRgPTyjxHnHTajK6lce_zSaV.png" group-title="FILM", Cinestar TV 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33521
 
-#EXTINF:-1 tvg-id="hayatovci" tvg-logo="http://repo.ottshow.net/pikoni/kids/hayatovci.gif" group-title="Kids", Hayatovci
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25970
+#EXTINF:-1 tvg-id="Cinestar TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omXi6SSaJAjve7PhA1BrzMC.png" group-title="FILM", Cinestar TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33522
 
-#EXTINF:-1 tvg-id="Cartoonito" tvg-logo="https://repo.ottshow.net/pikoni/kids/boomerangtv.gif" group-title="Kids", Cartoonito
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71114
+#EXTINF:-1 tvg-id="DIVA.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYKo3uTVIFcOCoo4KE9FHCFpZbJ9wzoYP6doYgLh2LrsA.png" group-title="FILM", DIVA HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33519
 
-#EXTINF:-1 tvg-id="rtl-kockica" tvg-logo="http://repo.ottshow.net/pikoni/kids/rtl-kockica.gif" group-title="Kids", Rtl Kockica
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25997
+#EXTINF:-1 tvg-id="Epic.Drama.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okwFgyK6R-eA8ei_YAagSs1.png" group-title="FILM", EPIC Drama HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33518
 
-#EXTINF:-1 tvg-id="disney-channel" tvg-logo="https://repo.ottshow.net/pikoni/kids/disneychannelde.gif" group-title="Kids", Disney Chanel
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71109
+#EXTINF:-1 tvg-id="Filmbox.Extra.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYY71v33KV0L5FHzpBzetkHCa5zQXEUtsgpyNYP7isqE2w.png" group-title="FILM", Filmbox Extra HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33517
 
-#EXTINF:-1 tvg-id="disney-junior" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/spanian/disnyjunior.gif" group-title="Kids", Disney Junior
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71268
+#EXTINF:-1 tvg-id="Film.Box.Stars.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol1rzuWW-wl11VQ-hYXWdpw.png" group-title="FILM", Filmbox Stars HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33516
 
-#EXTINF:-1 tvg-id="Dexy Tv" tvg-logo="https://repo.ottshow.net/pikoni/kids/dexytv.gif" group-title="Kids", Dexy Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67745
+#EXTINF:-1 tvg-id="FOX Crime HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYb1rFTwCU2ZP_47e7ZKqgzEhhsfLiDsraTU42uT_8CkzQ.png" group-title="FILM", FOX Crime HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33514
 
-#EXTINF:-1 tvg-id="Nova  Kids" tvg-logo="https://repo.ottshow.net/pikoni/kids/novakids.gif" group-title="Kids", Nova  Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67744
+#EXTINF:-1 tvg-id="FOX HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYaRfCDHd1wJPSi2R-PUQ-CAJRbeIE97XgEWnRGGqAzrmQ.png" group-title="FILM", FOX HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33515
 
-#EXTINF:-1 tvg-id="CoComelon" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/cocomeleon.gif" group-title="Kids", CoComelon
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69637
+#EXTINF:-1 tvg-id="FOX LIFE HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYw8XSXu6mqqZsOoYvX2kWY2tlY6KBm06kv5y6f3-Eyiw.png" group-title="FILM", FOX LIFE HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33513
 
-#EXTINF:-1 tvg-id="IDJ Kids" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/kids/idjkids.gif" group-title="Kids", IDJ Kids
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68943
+#EXTINF:-1 tvg-id="FOX Movies HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYapbaREb2kbCRMU_gUyFDelAmDX79g-6OYbFwYOZyF_hQ.png" group-title="FILM", FOX Movies HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33512
 
-#EXTINF:-1 tvg-id="Looney Tunes" tvg-logo="https://i.imgur.com/gVMdQt2.gif" group-title="Kids", Looney Tunes
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45122
+#EXTINF:-1 tvg-id="Friends 24/7 HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="FILM", Friends 24/7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33511
 
-#EXTINF:-1 tvg-id="Tom and Jerry" tvg-logo="https://repo.ottshow.net/pikoni/kids/tomandjerry.gif" group-title="Kids", Tom and Jerry
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67747
+#EXTINF:-1 tvg-id="HBO.2.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYcoi6R3HLdr7julv8rVG5ADAXBGID5jh_HxIS3bsR5hw.png" group-title="FILM", HBO 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33509
 
-#EXTINF:-1 tvg-id="Psici u Ophodnji" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/psiciuophodnji.gif" group-title="Kids", Psici u Ophodnji
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69630
+#EXTINF:-1 tvg-id="HBO.3.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYadu7Q01_JOznHXqqiryFCafL7vYFv6J6n6lT1GsULPWQ.png" group-title="FILM", HBO 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33508
 
-#EXTINF:-1 tvg-id="Mickey Mouse" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/kids/mickymouse.gif" group-title="Kids", Mickey Mouse
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/74173
+#EXTINF:-1 tvg-id="HBO.HD.hr" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYaQpiIyzFElvEQ2EB1HNn3IYwNY0OHE-pE_f__OXZLXSw.png" group-title="FILM", HBO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33510
 
-#EXTINF:-1 tvg-id="Masa i Medo" tvg-logo="https://repo.ottshow.net/pikoni/kids/masaimedo.gif" group-title="Kids", Masa i Medo
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67743
+#EXTINF:-1 tvg-id="HBO MAX HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG50HzR3kuqtyop2CWSJcTTZhPEWwq3OtG-UMpba1WJE2.png" group-title="FILM", HBO MAX HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33507
 
-#EXTINF:-1 tvg-id="Pepa Prašcic" tvg-logo="https://repo.ottshow.net/pikoni/kids/pepaprascic.gif" group-title="Kids", Pepa Prašcic
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67746
+#EXTINF:-1 tvg-id="Kino.TV.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okkdLtym-nFACCPWOwZZfFC.png" group-title="FILM", KINO TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33505
 
-#EXTINF:-1 tvg-id="Tri Mace" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/trimace.gif" group-title="Kids", Tri Mace
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69635
+#EXTINF:-1 tvg-id="LUD Zbunjen Normalan 24/7 HD" tvg-logo="https://teslavision.eu/img/TeslaVision400x400.png" group-title="FILM", LUD Zbunjen Normalan 24/7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33503
 
-#EXTINF:-1 tvg-id="A Je To" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/a-je-to.gif" group-title="Kids", A Je To
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69632
+#EXTINF:-1 tvg-id="M1 FILM GOLD HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omIWzzKuQnOc8TJXfRK0_c8.png" group-title="FILM", M1 FILM GOLD HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33501
 
-#EXTINF:-1 tvg-id="Strumpfovi" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/strumfovi.gif" group-title="Kids", Strumpfovi
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69633
+#EXTINF:-1 tvg-id="M1 FILM HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okGpsehP7Hzook5zvENdmUx.png" group-title="FILM", M1 FILM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33502
 
-#EXTINF:-1 tvg-id="Pingvini" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/kids/pingvini.gif" group-title="Kids", Pingvini
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69634
+#EXTINF:-1 tvg-id="Maxcro Select 1 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiKi_drQkghACufZ0a_kRkcf2RG5UaSPz7OruVUtlVqUtPw7kXZLzCFEm2VxJfveHGHgrQyOwLPgzQfJcwOcUhzd4ikBTLXkT8ZM_xpVEmaBA.png" group-title="FILM", Maxcro Select 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33500
 
-#EXTINF:-1 tvg-id="Mickey Mouse" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/mickymouse.gif" group-title="Kids", Mickey Mouse
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72012
+#EXTINF:-1 tvg-id="Maxcro Select 2 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiKi_drQkghACufZ0a_kRkcf2RG5UaSPz7OruVUtlVqUtPw7kXZLzCFEm2VxJfveHGHgrQyOwLPgzQfJcwOcUhzd4ikBTLXkT8ZM_xpVEmaBA.png" group-title="FILM", Maxcro Select 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33499
 
-#EXTINF:-1 tvg-id="Mr Magoo" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/mrmago.gif" group-title="Kids", Mr Magoo
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72013
+#EXTINF:-1 tvg-id="Maxcro Select 3 HD" tvg-logo="http://45.155.90.50:8080//images/jnHi6t7mGS4VtmzLYLJGg05IyrlJawBpSMdoMfD_MQhyHXLORJ9JBKvIC29eCcf2.png" group-title="FILM", Maxcro Select 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33498
 
-#EXTINF:-1 tvg-id="Larva" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/larva.gif" group-title="Kids", Larva
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72014
+#EXTINF:-1 tvg-id="Maxcro Select 5 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiKi_drQkghACufZ0a_kRkcf2RG5UaSPz7OruVUtlVqUtPw7kXZLzCFEm2VxJfveHGHgrQyOwLPgzQfJcwOcUhzd4ikBTLXkT8ZM_xpVEmaBA.png" group-title="FILM", Maxcro Select 5 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33496
 
-#EXTINF:-1 tvg-id="Blippi" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/bliipi.gif" group-title="Kids", Blippi
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72015
+#EXTINF:-1 tvg-id="Maxcro Select 6 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiKi_drQkghACufZ0a_kRkcf2RG5UaSPz7OruVUtlVqUtPw7kXZLzCFEm2VxJfveHGHgrQyOwLPgzQfJcwOcUhzd4ikBTLXkT8ZM_xpVEmaBA.png" group-title="FILM", Maxcro Select 6 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33495
 
-#EXTINF:-1 tvg-id="Lucky Luke" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/luckyluck.gif" group-title="Kids", Lucky Luke
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72016
+#EXTINF:-1 tvg-id="Maxcro Select 7 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiKi_drQkghACufZ0a_kRkcf2RG5UaSPz7OruVUtlVqUtPw7kXZLzCFEm2VxJfveHGHgrQyOwLPgzQfJcwOcUhzd4ikBTLXkT8ZM_xpVEmaBA.png" group-title="FILM", Maxcro Select 7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33494
 
-#EXTINF:-1 tvg-id="Alice i Lewis" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/aliceilewis.gif" group-title="Kids", Alice i Lewis
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72017
+#EXTINF:-1 tvg-id="Maxcro Select 8 HD" tvg-logo="http://45.155.90.50:8080//images/jnHi6t7mGS4VtmzLYLJGg05IyrlJawBpSMdoMfD_MQhyHXLORJ9JBKvIC29eCcf2.png" group-title="FILM", Maxcro Select 8 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33493
 
-#EXTINF:-1 tvg-id="SpongeBob" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/spongebob.gif" group-title="Kids", SpongeBob
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72018
+#EXTINF:-1 tvg-id="Maxcro Select 9 HD" tvg-logo="http://45.155.90.50:8080//images/jnHi6t7mGS4VtmzLYLJGg05IyrlJawBpSMdoMfD_MQhyHXLORJ9JBKvIC29eCcf2.png" group-title="FILM", Maxcro Select 9 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33492
 
-#EXTINF:-1 tvg-id="Pink Panther" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/thepinkpanter.gif" group-title="Kids", Pink Panther
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72019
+#EXTINF:-1 tvg-id="Pickbox HD" tvg-logo="http://45.155.90.50:8080//images/WlE54-jYrut34WDE-u4Xr6C4vu-65XABWXLq3yP04KXYDpurLA1aZBQsr5zpH7YTkNGiUheaueVdwr2CzYB7lg.png" group-title="FILM", Pickbox HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33489
 
-#EXTINF:-1 tvg-id="Profesor Baltazar" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/profesorbaltezar.gif" group-title="Kids", Profesor Baltazar
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72020
+#EXTINF:-1 tvg-id="Scifi MAX HD" tvg-logo="Scifi MAX" group-title="FILM", Scifi MAX HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33488
 
-#EXTINF:-1 tvg-id="Gormiti" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/gormiti.gif" group-title="Kids", Gormiti
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72021
+#EXTINF:-1 tvg-id="SUPERSTAR.2.rs" tvg-logo="https://cdn-0.tvprofil.com/cdn/200x200/4/img/kanali-logo/Superstar_2_RS_logo.png" group-title="FILM", Superstar 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33486
 
-#EXTINF:-1 tvg-id="MetaJets" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/metajets.gif" group-title="Kids", MetaJets
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72022
+#EXTINF:-1 tvg-id="Superstar.TV.rs" tvg-logo="https://cdn-0.tvprofil.com/cdn/200x200/4/img/kanali-logo/SuperstarTV_logo.png" group-title="FILM", Superstar TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33487
 
-#EXTINF:-1 tvg-id="Agent Binky" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/agnetbinky.gif" group-title="Kids", Agent Binky
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72023
+#EXTINF:-1 tvg-id="TV1000.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omoU0STyqvnlQpkiirEJ1Id.png" group-title="FILM", TV 1000 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33473
 
-#EXTINF:-1 tvg-id="Bolek i Lolek" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/bolekilolek.gif" group-title="Kids", Bolek i Lolek
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72024
+#EXTINF:-1 tvg-id="TV GORA Premiere 1 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Premiere 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33475
 
-#EXTINF:-1 tvg-id="Mr Bean" tvg-logo="https://repo.ottshow.net/pikoni/ikone5/mrbean.gif" group-title="Kids", Mr Bean
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72029
+#EXTINF:-1 tvg-id="TV GORA Select 1 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Select 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33485
 
-#EXTINF:-1 tvg-id="La Linea" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/kids/la-liane.gif" group-title="Kids", La Linea
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/73980
+#EXTINF:-1 tvg-id="TV GORA Select 10 HD" tvg-logo="http://medialogo.hopto.me/logo/Filmski/FilmZastava.png" group-title="FILM", TV GORA Select 10 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33476
 
-#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://picons.ottshow.net/pikoni/doku/nationalgeographic.gif" group-title="Doku", National Geographic
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25978
+#EXTINF:-1 tvg-id="TV GORA Select 2 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Select 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33484
 
-#EXTINF:-1 tvg-id="national-geographic-wild" tvg-logo="https://picons.ottshow.net/pikoni/doku/natgeowild.gif" group-title="Doku", NatGeo Wild
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25977
+#EXTINF:-1 tvg-id="TV GORA Select 3 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Select 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33483
 
-#EXTINF:-1 tvg-id="discovery-europe" tvg-logo="https://picons.ottshow.net/pikoni/doku/discovery.gif" group-title="Doku", Discovery Channel
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68
+#EXTINF:-1 tvg-id="TV GORA Select 4 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Select 4 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33482
 
-#EXTINF:-1 tvg-id="investigation-discovery" tvg-logo="https://picons.ottshow.net/pikoni/doku/discoveryid.gif" group-title="Doku", Discovery ID
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25980
+#EXTINF:-1 tvg-id="TV GORA Select 5 HD" tvg-logo="http://45.155.90.50:8080//images/fGfsij-utLG4txTwSa8HuYbzHNZtH7kLZMSQgfrcG3xr-7DolYDY4DO1mZJYE54me0Z9DZrSV3AVLbqD69Ksqw.png" group-title="FILM", TV GORA Select 5 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33481
 
-#EXTINF:-1 tvg-id="discovery-science" tvg-logo="https://picons.ottshow.net/pikoni/doku/discoverysince.gif" group-title="Doku", Discovery Science
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25984
+#EXTINF:-1 tvg-id="City.play.rs" tvg-logo="noimage.png" group-title="MUZIKA", Cityplay HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33444
 
-#EXTINF:-1 tvg-id="discovery-tlc" tvg-logo="https://picons.ottshow.net/pikoni/doku/tlc.gif" group-title="Doku", TLC
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/74
+#EXTINF:-1 tvg-id="CMC.hr" tvg-logo="http://45.155.90.50:8080//images/tNtVPFUCJQKE1Ou9DNzCsu-2oavBuSVv-5_l84JXwvF6a2tojm4ZcnF4glV0zyDUPxBpxarmXfJQcZY7ifq_Rg.png" group-title="MUZIKA", CMC HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33443
 
-#EXTINF:-1 tvg-id="discovery-animal" tvg-logo="https://picons.ottshow.net/pikoni/doku/AnimalPlanet.gif" group-title="Doku", Animal Planet
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25983
+#EXTINF:-1 tvg-id="DMSAT.rs" tvg-logo="http://45.155.90.50:8080//images/tNtVPFUCJQKE1Ou9DNzCsu-2oavBuSVv-5_l84JXwvH3lFGjkJFoeqlS0os0mflcPVwwfWh76M0u1XQZX_Fazw.png" group-title="MUZIKA", DM SAT HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33442
 
-#EXTINF:-1 tvg-id="crime-investigation" tvg-logo="https://picons.ottshow.net/pikoni/doku/invs+.gif" group-title="Doku", Crime & Invvestigation
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25982
+#EXTINF:-1 tvg-id="DUGA TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ombeg9Q4cXCCNFtYvJdNFq6.png" group-title="MUZIKA", DUGA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33440
 
-#EXTINF:-1 tvg-id="history-channel" tvg-logo="https://picons.ottshow.net/pikoni/doku/history.gif" group-title="Doku", History
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2574
+#EXTINF:-1 tvg-id="Grand 2 HD" tvg-logo="http://repo.ottshow.net/pikoni/music/grand2.gif" group-title="MUZIKA", Grand 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33439
 
-#EXTINF:-1 tvg-id="history-channel-2" tvg-logo="https://picons.ottshow.net/pikoni/doku/h2history%202.gif" group-title="Doku", History 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25981
+#EXTINF:-1 tvg-id="Grand Narodna TV HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/grand-rs.png" group-title="MUZIKA", Grand Narodna TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33438
 
-#EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://picons.ottshow.net/pikoni/doku/Vaistnature.gif" group-title="Doku", Viasat Nature
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4126
+#EXTINF:-1 tvg-id="Hayat FOLK HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TIpVI-HlICWxkf0eyJ2u0I_LbvEA35sDbfLNYYMycRTYUoJWheHSImLMFheo6Xc7-g.png" group-title="MUZIKA", Hayat FOLK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33437
 
-#EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://picons.ottshow.net/pikoni/doku/viasthistory.gif" group-title="Doku", Viasat History
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2797
+#EXTINF:-1 tvg-id="Hayat Music HD" tvg-logo="http://45.155.90.50:8080//images/tNtVPFUCJQKE1Ou9DNzCsu-2oavBuSVv-5_l84JXwvFweoO346j_tSBru1i8sM0tc2K-vh5TwRikH62aUzUGcA.png" group-title="MUZIKA", Hayat Music HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33436
 
-#EXTINF:-1 tvg-id="viasat-explorer" tvg-logo="https://picons.ottshow.net/pikoni/doku/vaisetexpliore.gif" group-title="Doku", Viasat Explorer
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1204
+#EXTINF:-1 tvg-id="IDJTV.HD.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhTI64Ov_ZvYcqrX9oaZyPgJhj4acvpAVE_pXRajTNMUaCwWnfJIapqaC-fuNWMPQhA7RZBVvpDJuIy6XWVmV8EBQkYNf1K91lNB1Sf21FLNT_lIH9GEMBi3W-VfA4JqU3vpGAyjsYwVh9ZaNZgrpgs.png" group-title="MUZIKA", IDJ TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33435
 
-#EXTINF:-1 tvg-id="balkan-trip" tvg-logo="http://repo.ottshow.net/pikoni/srbija/balkantriptv.gif" group-title="Doku", Balkan Trip
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4485
+#EXTINF:-1 tvg-id="Imperia TV HD" tvg-logo="http://smartntv.pro/logokanali/muzik/imperijallo.png" group-title="MUZIKA", Imperia TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33434
 
-#EXTINF:-1 tvg-id="lov-i-ribolov" tvg-logo="https://picons.ottshow.net/pikoni/doku/Loviribolov.gif" group-title="Doku", Lov i Ribolov
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/65
+#EXTINF:-1 tvg-id="Jugoton.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRi584KfXZc0tjT-lLWctmFV.png" group-title="MUZIKA", Jugoton HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33433
 
-#EXTINF:-1 tvg-id="travel-channel" tvg-logo="https://picons.ottshow.net/pikoni/doku/travel.gif" group-title="Doku", Travel Channel
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/181
+#EXTINF:-1 tvg-id="Karolina HD" tvg-logo="noimage.png" group-title="MUZIKA", Karolina HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33432
 
-#EXTINF:-1 tvg-id="BBC Earth" tvg-logo="https://picons.ottshow.net/pikoni/doku/bbcearth.gif" group-title="Doku", BBC Earth
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24373
+#EXTINF:-1 tvg-id="MTV Classic HD" tvg-logo="https://imgx.fubo.tv/station_logos/mtv_classic_c.png" group-title="MUZIKA", MTV Classic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33430
 
-#EXTINF:-1 tvg-id="food-network" tvg-logo="https://picons.ottshow.net/pikoni/doku/fooodnewttork.gif" group-title="Doku", Food Network
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/33261
+#EXTINF:-1 tvg-id="MTV Dance HD" tvg-logo="https://e7.pngegg.com/pngimages/741/396/png-clipart-mtv-europe-music-award-logo-tv-television-others-miscellaneous-television.png" group-title="MUZIKA", MTV Dance HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33431
 
-#EXTINF:-1 tvg-id="24kitchen" tvg-logo="https://picons.ottshow.net/pikoni/doku/24kitchen.gif" group-title="Doku", 24 Kitchen
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25985
+#EXTINF:-1 tvg-id="MTV HITS HD" tvg-logo="http://bumtv.mrak-iptv.com:25461/images/mtvhits.png" group-title="MUZIKA", MTV HITS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33429
 
-#EXTINF:-1 tvg-id="entertainment" tvg-logo="https://picons.ottshow.net/pikoni/doku/Eenternesto.gif" group-title="Doku", E! Entertainment
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2572
+#EXTINF:-1 tvg-id="MTV Music HD" tvg-logo="http://smartntv.pro/logokanali/muzik/mttmussic.png" group-title="MUZIKA", MTV Music HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33428
 
-#EXTINF:-1 tvg-id="doku-tv" tvg-logo="http://repo.ottshow.net/pikoni/doku/dokutv.gif" group-title="Doku", Doku TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/31853
+#EXTINF:-1 tvg-id="MTV ROCK HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/MTV_Rocks_2017_logo.svg/1200px-MTV_Rocks_2017_logo.svg.png" group-title="MUZIKA", MTV ROCK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33427
 
-#EXTINF:-1 tvg-id="HGTV" tvg-logo="http://web.izipizi1.info/pi/jyw.png" group-title="Doku", HGTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/39108
+#EXTINF:-1 tvg-id="PINK FOLK 1 HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TIpVI-HlICWxkf0eyJ2u0I88Mtfkqv-TQ7Mp76AHVM4jeliAHMJ8QVLgmXQQLIKpaQ.png" group-title="MUZIKA", PINK FOLK 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33424
 
-#EXTINF:-1 tvg-id="htv1" tvg-logo="https://repo.ottshow.net/pikoni/ikone45345/natucialchannel.gif" group-title="Doku", Nautical Channel
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/71247
+#EXTINF:-1 tvg-id="Pink.Folk.2.rs" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TIpVI-HlICWxkf0eyJ2u0I8jOXVW9yCR_LpmV0F8vsCrAcEvAo0-Q-YsY7YuWFlzMw.png" group-title="MUZIKA", PINK FOLK 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33423
 
-#EXTINF:-1 tvg-id="pink-fashion" tvg-logo="https://picons.ottshow.net/pikoni/doku/FashonTV.gif" group-title="Doku", Fashion TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/9108
+#EXTINF:-1 tvg-id="Pink.Hits.2.rs" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TG-6dNDbrYw8s3f14tTSq6o_Zxt9IW2BUYnXwJ-Sl93bei6BZTemzEzCy_fiqcC1hg.png" group-title="MUZIKA", PINK HITS 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33421
 
-#EXTINF:-1 tvg-id="htv1" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/doku/love4knaturer.gif" group-title="Doku", Love Nature 4K
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68948
+#EXTINF:-1 tvg-id="PINK HITS HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TG-6dNDbrYw8s3f14tTSq6qGO54br6LImIPI5z7kPXqBgkoqKKBHLCvvoxMTkz18Vg.png" group-title="MUZIKA", PINK HITS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33422
 
-#EXTINF:-1 tvg-id="hbo" tvg-logo="http://repo.ottshow.net/pikoni/film/hbo.gif" group-title="Film", HBO
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/44
+#EXTINF:-1 tvg-id="PINK Music 1 HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TIpVI-HlICWxkf0eyJ2u0I-_XXla2TZLZ1SR7Mw3CTH33kM2f-eBV1pi86ScD-aT-g.png" group-title="MUZIKA", PINK Music 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33420
 
-#EXTINF:-1 tvg-id="hbo-comedy" tvg-logo="http://repo.ottshow.net/pikoni/film/hbo2.gif" group-title="Film", HBO 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/72
+#EXTINF:-1 tvg-id="Pink.Music.2.rs" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TIpVI-HlICWxkf0eyJ2u0I_HF-qb4x8fq29CODtp7n0TZniptOaF1aT7upU1sEMx9A.png" group-title="MUZIKA", PINK Music 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33419
 
-#EXTINF:-1 tvg-id="hbo3" tvg-logo="http://repo.ottshow.net/pikoni/film/hbo3.gif" group-title="Film", HBO 3
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1555
+#EXTINF:-1 tvg-id="Planeta TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/Planet_TV_%28Slovenia%29_Logo_%282021%29.png" group-title="MUZIKA", Planeta TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33418
 
-#EXTINF:-1 tvg-id="cinemax" tvg-logo="http://repo.ottshow.net/pikoni/film/cinemax.gif" group-title="Film", Cinemax
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70
+#EXTINF:-1 tvg-id="Sevdah.TV.ba" tvg-logo="noimage.png" group-title="MUZIKA", Sevdah TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33416
 
-#EXTINF:-1 tvg-id="cinemax-2" tvg-logo="http://repo.ottshow.net/pikoni/film/cinemax2.gif" group-title="Film", Cinemax  2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/126
+#EXTINF:-1 tvg-id="TDI Radio TV HD" tvg-logo="noimage.png" group-title="MUZIKA", TDI Radio TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33415
 
-#EXTINF:-1 tvg-id="cinestar-premiere" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestarpremier1.gif" group-title="Film", CineStar Premiere 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/36
+#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-logo="http://45.155.90.50:8080//images/dsAt8cMDBjbP3mVNdeYR4UO93ASuNwybg4y7wQMq2ck5w8MABOC9Ud-oYgtvHipO.png" group-title="MUZIKA", TOP TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33414
 
-#EXTINF:-1 tvg-id="cinestar-premiere-2" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestarpremier2.gif" group-title="Film", CineStar Premiere 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/37
+#EXTINF:-1 tvg-id="Toxic HD" tvg-logo="noimage.png" group-title="MUZIKA", Toxic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33413
 
-#EXTINF:-1 tvg-id="cinestar-tv" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestartv.gif" group-title="Film", CineStar TV 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/3851
+#EXTINF:-1 tvg-id="Valentino TV HD" tvg-logo="noimage.png" group-title="MUZIKA", Valentino TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33412
 
-#EXTINF:-1 tvg-id="cinestar-tv-2" tvg-logo="http://web.izipizi1.info/pi/cinestartv2.png" group-title="Film", CineStar TV 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/37920
+#EXTINF:-1 tvg-id="YU Planet HD" tvg-logo="noimage.png" group-title="MUZIKA", YU Planet HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33410
 
-#EXTINF:-1 tvg-id="cinestar-action-thriller" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestaraction.gif" group-title="Film", CineStar Action
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2685
+#EXTINF:-1 tvg-id="AL Jazzera Balkans HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9f/Al_Jazeera_Balkans.png" group-title="BiH", AL Jazzera Balkans HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33634
 
-#EXTINF:-1 tvg-id="cinestar-tv-fantasy" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestarfantasy.gif" group-title="Film", CineStar Fantasy
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/10444
+#EXTINF:-1 tvg-id="ALFA TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1on4aMgS_ixiNi9CriFALVdd.png" group-title="BiH", ALFA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33618
 
-#EXTINF:-1 tvg-id="cinestar-tv-comedy" tvg-logo="http://repo.ottshow.net/pikoni/film/cinestarcomedy.gif" group-title="Film", CineStar Comedy
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30492
+#EXTINF:-1 tvg-id="ATV Banja LUKA HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/960px-Flag_of_Bosnia_and_Herzegovina.svg.png" group-title="BiH", ATV Banja LUKA HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33619
 
-#EXTINF:-1 tvg-id="fox" tvg-logo="http://repo.ottshow.net/pikoni/film/fox.gif" group-title="Film", STAR Channel
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/178
+#EXTINF:-1 tvg-id="BHT.1.HD.ba" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgRC1axFt2WzMeV8i0FGmAY2l-NwTmAiV6tFgNF_OqdmeA6p21ETFnNYGs2LRpl2SLvhC5evJoCMeLdduGmj2bas9G-wbYPWartpyA8JemipQ.png" group-title="BiH", BHT 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33633
 
-#EXTINF:-1 tvg-id="fox-movies" tvg-logo="http://repo.ottshow.net/pikoni/film/foxmovies.gif" group-title="Film", STAR Movies
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/25990
+#EXTINF:-1 tvg-id="BN.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYZ4BCW3IKpL1CMfSeAOvm8mLZp3NgT9wD-y-yVazhSAow.png" group-title="BiH", BN HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33622
 
-#EXTINF:-1 tvg-id="fox-life" tvg-logo="http://repo.ottshow.net/pikoni/film/foxlife.gif" group-title="Film", STAR Life
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1378
+#EXTINF:-1 tvg-id="City.TV.HD.ba" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYaFpqpAP0dIAnPc2Mbm9Mqbe5lGXhlDBFexy2uygsy9SA.png" group-title="BiH", CITY TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33599
 
-#EXTINF:-1 tvg-id="fox-crime" tvg-logo="http://repo.ottshow.net/pikoni/film/foxcrime.gif" group-title="Film", STAR Crime
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1553
+#EXTINF:-1 tvg-id="ELTA TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olfo1iEpOloxkDCYSolJYMy.png" group-title="BiH", ELTA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33617
 
-#EXTINF:-1 tvg-id="m1-gold" tvg-logo="http://repo.ottshow.net/pikoni/film/m1goldfilm.gif" group-title="Film", M1 Gold
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1351
+#EXTINF:-1 tvg-id="Face.TV.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onmX3L7iPyNDKcgNXhJbn12.png" group-title="BiH", FACE TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33632
 
-#EXTINF:-1 tvg-id="m1-film" tvg-logo="http://repo.ottshow.net/pikoni/film/m1family.gif" group-title="Film", M1 Film
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2494
+#EXTINF:-1 tvg-id="FTV.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okqVm8_L5hjKbbZObFNO4U_.png" group-title="BiH", FTV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33631
 
-#EXTINF:-1 tvg-id="m1-family" tvg-logo="http://repo.ottshow.net/pikoni/film/m1family.gif" group-title="Film", M1 Family
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24936
+#EXTINF:-1 tvg-id="GLAS Drine HD" tvg-logo="http://45.155.90.50:8080//images/Y_EhZaxGwssDVtP5z8h-lUpYRTrYomieNpzp9i5w_6zbzKRZksVtbECaDQmfiMo5VCA1GqUY4ugwJTYSRqqPE3kkxdnF5aGl5xJTYboRyLo.png" group-title="BiH", GLAS Drine HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33598
 
-#EXTINF:-1 tvg-id="tv1000-balkan" tvg-logo="http://repo.ottshow.net/pikoni/film/tv1000.gif" group-title="Film", TV 1000
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/705
+#EXTINF:-1 tvg-id="Hayat PLUS HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okLltSxJAEyszf3mHAktmfs.png" group-title="BiH", Hayat PLUS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33628
 
-#EXTINF:-1 tvg-id="axn" tvg-logo="http://repo.ottshow.net/pikoni/film/axn.gif" group-title="Film", AXN
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1181
+#EXTINF:-1 tvg-id="Hayat TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okeoa68Nw30kGo8grLoJAoJ.png" group-title="BiH", Hayat TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33629
 
-#EXTINF:-1 tvg-id="axn-spin" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/film/axnspin.gif" group-title="Film", AXN Spin
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69009
+#EXTINF:-1 tvg-id="HEMA TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olaCbhYM6EIitHKTceMnnhc.png" group-title="BiH", HEMA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33597
 
-#EXTINF:-1 tvg-id="scifi" tvg-logo="http://repo.ottshow.net/pikoni/film/scifi.gif" group-title="Film", SciFi
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/8859
+#EXTINF:-1 tvg-id="HIT Brcko TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omnIH2eKfWmwSkw7gmZdKps.png" group-title="BiH", HIT Brcko TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33595
 
-#EXTINF:-1 tvg-id="cinemania" tvg-logo="http://repo.ottshow.net/pikoni/film/cinemania.gif" group-title="Film", Cinemania
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/357
+#EXTINF:-1 tvg-id="Izvorna.TV.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olAycuhVjgj_FE7kWrRBTDO.png" group-title="BiH", Izvorna TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33594
 
-#EXTINF:-1 tvg-id="cinema-tv" tvg-logo="http://repo.ottshow.net/pikoni/film/cinematvbh.gif" group-title="Film", RTL Play Premium
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/174
+#EXTINF:-1 tvg-id="K3 TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol4-mb92xMuFptkib_tflXU.png" group-title="BiH", K3 TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33615
 
-#EXTINF:-1 tvg-id="pickbox-tv" tvg-logo="http://repo.ottshow.net/pikoni/film/pickboxtv.gif" group-title="Film", PickboxTV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1630
+#EXTINF:-1 tvg-id="MTV.Igman.HD.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ondvSCLibqg_Xld9_KqT9S7.png" group-title="BiH", MTV Igman HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33612
 
-#EXTINF:-1 tvg-id="kinotv" tvg-logo="http://repo.ottshow.net/pikoni/film/kinotv.gif" group-title="Film", Kino TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4223
+#EXTINF:-1 tvg-id="N1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om3UcQWZG0OfZq90-R2Ga3w.png" group-title="BiH", N1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33623
 
-#EXTINF:-1 tvg-id="universal-channel" tvg-logo="http://repo.ottshow.net/pikoni/film/divatv.gif" group-title="Film", DIVA
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4224
+#EXTINF:-1 tvg-id="Nova.BH.HD.(BIH).ba" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYYMk-DV4QHNnA1m6S_iZPleh93EeIl9ZwY29Z4CsSuNYA.png" group-title="BiH", NOVA BH HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33630
 
-#EXTINF:-1 tvg-id="amc" tvg-logo="http://repo.ottshow.net/pikoni/film/amc.gif" group-title="Film", AMC
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/9109
+#EXTINF:-1 tvg-id="NTV.IC.Kakanj.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olysJgg7fmIL1DNP2s_Dhfi.png" group-title="BiH", NTV IC Kakanj HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33611
 
-#EXTINF:-1 tvg-id="epic-drama" tvg-logo="http://repo.ottshow.net/pikoni/film/epicdrama.gif" group-title="Film", EPIC Drama
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24362
+#EXTINF:-1 tvg-id="O.Kanal.HD.ba" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYbMnmjCuAivtIZ8ZHr0nkixJdP3ZQT6hZHTF_stQvpUKQ.png" group-title="BiH", O Kanal HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33592
 
-#EXTINF:-1 tvg-id="Sehara TV" tvg-logo="http://repo.ottshow.net/pikoni/film/tvsehara.gif" group-title="Film", Sehara TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/29202
+#EXTINF:-1 tvg-id="OBN.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okQZikB0vH8VCrWEKTQf_tW.png" group-title="BiH", OBN HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33627
 
-#EXTINF:-1 tvg-id="Klasik TV" tvg-logo="http://repo.ottshow.net/pikoni/film/klasiktv.gif" group-title="Film", Klasik TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/38
+#EXTINF:-1 tvg-id="Posavina.TV.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olzJdnKo2uIcHuR7HDq14Ah.png" group-title="BiH", Posavina TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33596
 
-#EXTINF:-1 tvg-id="Film Klub" tvg-logo="http://repo.ottshow.net/pikoni/film/filmklub.gif" group-title="Film", Film Klub
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1073
+#EXTINF:-1 tvg-id="RTRS.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol9RpLp9hoK82mGgYZhAI7z.png" group-title="BiH", RTRS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33621
 
-#EXTINF:-1 tvg-id="Dizi" tvg-logo="noimage.png" group-title="Film", Dizi
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/77667
+#EXTINF:-1 tvg-id="RTRS.Plus.ba" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onckRNHvz8upX7KfDrpIRpD.png" group-title="BiH", RTRS PLUS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33620
 
-#EXTINF:-1 tvg-id="Euro Cinema 1" tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/eurocinema.gif" group-title="Film", Euro Cinema 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68477
+#EXTINF:-1 tvg-id="RTV Herceg Bosne HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/RTV_Herceg-Bosne_Logo.jpg" group-title="BiH", RTV Herceg Bosne HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33626
 
-#EXTINF:-1 tvg-id="Euro Cinema 2" tvg-logo="https://repo.ottshow.net/pikoni/Ikone45/eurocinema2.gif" group-title="Film", Euro Cinema 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68478
+#EXTINF:-1 tvg-id="RTV.Visoko.ba" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4c/Visocka_logo.png" group-title="BiH", RTV Visoko HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33601
 
-#EXTINF:-1 tvg-id="HBO MAX" tvg-logo="http://repo.ottshow.net/pikoni/film/hbo.gif" group-title="Film", HBO MAX
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45107
+#EXTINF:-1 tvg-id="Sandzak.TV.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okBJgPRn5Wf1c6w-2Xb0G2y.png" group-title="BiH", Sandzak TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33609
 
-#EXTINF:-1 tvg-id="Cine+Select 1 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 1 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45268
+#EXTINF:-1 tvg-id="TK HD" tvg-logo="http://45.155.90.50:8080//images/fDlJV2WfdRYyRmseFbbinGX8IxPCeXdPgn_hgYF2Hj08HjPSJ9I-yLe9kZkcx7xxgvink0ffvy6ObKD_0VohQQxVxXgg1TBdiEOL2xBAAB38Y5T_zYOpLSx53KbMnPTu.png" group-title="BiH", TK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33600
 
-#EXTINF:-1 tvg-id="Cine+Select 2 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 2 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45269
+#EXTINF:-1 tvg-id="TV 5 Islam HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om8HlcQheRdJVOkceCGWvtm.png" group-title="BiH", TV 5 Islam HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33607
 
-#EXTINF:-1 tvg-id="Cine+Select 3 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 3 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45270
+#EXTINF:-1 tvg-id="TV B1 Gradacac HD" tvg-logo="data:image/png;base64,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" group-title="BiH", TV B1 Gradacac HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33606
 
-#EXTINF:-1 tvg-id="Cine+Select 4 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 4 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45271
+#EXTINF:-1 tvg-id="TV.Podrinje.rs" tvg-logo="http://repo.ottshow.net/pikoni/bosna/tvpodrinje.gif" group-title="BiH", TV Podrinje HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33605
 
-#EXTINF:-1 tvg-id="Cine+Select 5 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 5 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45272
+#EXTINF:-1 tvg-id="TV Sarajevo HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olAn2fo_t0050IkmD069kuG.png" group-title="BiH", TV Sarajevo HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33624
 
-#EXTINF:-1 tvg-id="Cine+Select 6 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 6 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45273
+#EXTINF:-1 tvg-id="TV SLON Extra HD" tvg-logo="data:image/png;base64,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" group-title="BiH", TV SLON Extra HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33603
 
-#EXTINF:-1 tvg-id="Cine+Select 7 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 7 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45274
+#EXTINF:-1 tvg-id="TV Zenica HD" tvg-logo="http://mediaiptv.tv:8080/assets/img/rtvzenica.png" group-title="BiH", TV Zenica HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33604
 
-#EXTINF:-1 tvg-id="Cine+Select 8 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 8 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45275
+#EXTINF:-1 tvg-id="USK HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok56hNuodCY-9eneFcc5ICn.png" group-title="BiH", USK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33591
 
-#EXTINF:-1 tvg-id="Cine+Select 9 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 9 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45276
+#EXTINF:-1 tvg-id="Vikom TV HD" tvg-logo="noimage.png" group-title="BiH", Vikom TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33593
 
-#EXTINF:-1 tvg-id="Cine+Select 10 HD" tvg-logo="https://repo.ottshow.net/pikoni/mt/cine-plus.gif" group-title="Film", Cine+Select 10 HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45277
+#EXTINF:-1 tvg-id="nova-m"  group-title="CRNA GORA", NOVA M HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/35403
 
-#EXTINF:-1 tvg-id="Lud Zbunjen Normalan" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/film/lzn.gif" group-title="Film", Lud Zbunjen Normalan
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68944
+#EXTINF:-1 tvg-id="telma" tvg-logo="noimage.png" group-title="CRNA GORA", Telma HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/35407
 
-#EXTINF:-1 tvg-id="imperiatv" tvg-logo="http://repo.ottshow.net/pikoni/music/imperija.gif" group-title="Music", Imperija
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/24800
+#EXTINF:-1 tvg-id="tvcg1" tvg-logo="noimage.png" group-title="CRNA GORA", TVCG 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/35408
 
-#EXTINF:-1 tvg-id="toxic-tv" tvg-logo="http://repo.ottshow.net/pikoni/music/toxictv.gif" group-title="Music", Toxic TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/3823
+#EXTINF:-1 tvg-id="tvcg2" tvg-logo="noimage.png" group-title="CRNA GORA", TVCG 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/35409
 
-#EXTINF:-1 tvg-id="IDJ TV HD" tvg-logo="http://repo.ottshow.net/pikoni/music/idjtvhd.gif" group-title="Music", IDJ TV HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1112
+#EXTINF:-1 tvg-id="tvcg-sat" tvg-logo="noimage.png" group-title="CRNA GORA", TVCG SAT HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/35410
 
-#EXTINF:-1 tvg-id="UZIVOTEKA" tvg-logo="https://repo.ottshow.net/pikoni/Ikone45/uzivoteka.gif" group-title="Music", UZIVOTEKA
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/45114
+#EXTINF:-1 tvg-id="HUGO 5 HD" tvg-logo="noimage.png" group-title="MAKEDONIJA", HUGO 5 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33565
 
-#EXTINF:-1 tvg-id="Kafansko Vece" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/kafanskovece.gif" group-title="Music", Kafansko Vece
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/70263
+#EXTINF:-1 tvg-id="24 Vesti HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG2PxOBEbSlvFDLsFbzyINTjgR91oaxfnLztlz0aaxgM1.png" group-title="MAKEDONIJA", 24 Vesti HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33579
 
-#EXTINF:-1 tvg-id="extratv" tvg-logo="https://repo.ottshow.net/pikoni/zadnji%20update/extratv.gif" group-title="Music", Extra Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/68474
+#EXTINF:-1 tvg-id="ALFA TV HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG6dF5NbDd8JYCSaAMX-8b_Qz-VyioOGmEgs1pzBqnXOo.png" group-title="MAKEDONIJA", ALFA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33573
 
-#EXTINF:-1 tvg-id="hayat-music" tvg-logo="http://repo.ottshow.net/pikoni/music/hayatmusic.gif" group-title="Music", Hayat Music
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/51
+#EXTINF:-1 tvg-id="Alsat HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGwp_lDxWlF_VuY3pDFV4RFFFo3hvtE_XWVX-ZdmUVhDR.png" group-title="MAKEDONIJA", Alsat HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33572
 
-#EXTINF:-1 tvg-id="hayat-folk" tvg-logo="http://repo.ottshow.net/pikoni/music/hayatfolk.gif" group-title="Music", Hayat Folk
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/131
+#EXTINF:-1 tvg-id="CineStar.TV.Premiere.1.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG5bCajgvSqAJXSL-v-3dsFfwJSEg43Ry4lrfT9LOHmPL1j7vzsKsAvSdP1zX0vCjYg.png" group-title="MAKEDONIJA", Cinestar TV Premiere 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33563
 
-#EXTINF:-1 tvg-id="bn-music" tvg-logo="http://repo.ottshow.net/pikoni/music/bnmusic.gif" group-title="Music", BN Music
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/46
+#EXTINF:-1 tvg-id="CineStar.TV.Premiere.2.HD.hr" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG2CYsMDiT6UoHTh3vc80ktVBd18lpO-tcv6YzGd9lhRver-VBxXvD1BqnpuKWqp_tA.png" group-title="MAKEDONIJA", Cinestar TV Premiere 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33562
 
-#EXTINF:-1 tvg-id="dmsat" tvg-logo="http://repo.ottshow.net/pikoni/music/dmsat.gif" group-title="Music", DM Sat
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/26004
+#EXTINF:-1 tvg-id="FOX LIFE HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGxiNxkAUcS19Uo_bZxEtXJhC5aZCwxIkH0RwJhRt1qug.png" group-title="MAKEDONIJA", FOX LIFE HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33571
 
-#EXTINF:-1 tvg-id="bravo-mjuzik" tvg-logo="http://repo.ottshow.net/pikoni/music/bravo_music.gif" group-title="Music", Bravo Music
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35952
+#EXTINF:-1 tvg-id="HUGO 1 HD" tvg-logo="https://i.ibb.co/VpCS5TL/hugoo.png" group-title="MAKEDONIJA", HUGO 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33569
 
-#EXTINF:-1 tvg-id="pink-folk" tvg-logo="http://repo.ottshow.net/pikoni/music/pinkfolk1.gif" group-title="Music", Pink Folk 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/97
+#EXTINF:-1 tvg-id="HUGO 2 HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG_YDnLLJTHaI65niGO1_va9EC78VNhT1QazHOukYli-W.png" group-title="MAKEDONIJA", HUGO 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33568
 
-#EXTINF:-1 tvg-id="pink-folk-2" tvg-logo="http://repo.ottshow.net/pikoni/music/pinkfolk2.gif" group-title="Music", Pink Folk 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/504
+#EXTINF:-1 tvg-id="HUGO 4 HD" tvg-logo="https://i.ibb.co/VpCS5TL/hugoo.png" group-title="MAKEDONIJA", HUGO 4 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33566
 
-#EXTINF:-1 tvg-id="grand-narodna-tv" tvg-logo="http://repo.ottshow.net/pikoni/music/grand.gif" group-title="Music", Grand
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/21
+#EXTINF:-1 tvg-id="INTV Avstralija HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGyaOmhfiahp1QtHVUZDUUFwRtBDTGqy9j1gZqaFMiArt.png" group-title="MAKEDONIJA", INTV Avstralija HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33554
 
-#EXTINF:-1 tvg-id="Grand 2" tvg-logo="http://repo.ottshow.net/pikoni/music/grand2.gif" group-title="Music", Grand 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1071
+#EXTINF:-1 tvg-id="Kanal 5 HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG-gDoE7yO3GDrAbI_rG6bRwPj5RYZQ3Sra1q4EKWBztY.png" group-title="MAKEDONIJA", Kanal 5 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33577
 
-#EXTINF:-1 tvg-id="sevdah-tv" tvg-logo="http://repo.ottshow.net/pikoni/music/tvsevdah.gif" group-title="Music", TV Sevdah
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/730
+#EXTINF:-1 tvg-id="Kanal 8 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiPNRhNR8XehlVJK8UCzEG8ACF_KovX8-Mum180gsoIGFnpcA-md8mJc8es-Pxjlx--lh3dZ6lIkRxIIlxCOuuXvd40SbzHTmnucbprpH4oZw.png" group-title="MAKEDONIJA", Kanal 8 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33576
 
-#EXTINF:-1 tvg-id="izvorna-tv" tvg-logo="http://repo.ottshow.net/pikoni/music/izvornatv.gif" group-title="Music", Izvorna TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/231
+#EXTINF:-1 tvg-id="M:net INFO HD" tvg-logo="https://i.ibb.co/sRQ9psw/mnet.png" group-title="MAKEDONIJA", M:net INFO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33552
 
-#EXTINF:-1 tvg-id="otv-valentino" tvg-logo="http://repo.ottshow.net/pikoni/music/otvvaletinovo.gif" group-title="Music", OTV Valentino
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/152
+#EXTINF:-1 tvg-id="M:net KIDS HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG1rWrhqtT_CSYtPZXMweBONh8Wkek7c9Cj5aduO1MwHn.png" group-title="MAKEDONIJA", M:net KIDS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33551
 
-#EXTINF:-1 tvg-id="valentino-music" tvg-logo="http://repo.ottshow.net/pikoni/music/valetinovofolk.gif" group-title="Music", Valentino Music
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/32083
+#EXTINF:-1 tvg-id="M:net Sport HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG1rWrhqtT_CSYtPZXMweBONh8Wkek7c9Cj5aduO1MwHn.png" group-title="MAKEDONIJA", M:net Sport HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33550
 
-#EXTINF:-1 tvg-id="valentino-etno" tvg-logo="http://repo.ottshow.net/pikoni/music/valetino-etno.gif" group-title="Music", Valentino Etno
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/32082
+#EXTINF:-1 tvg-id="MRT 1 HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGygS9c2TxOMYOdn2E4cvzcWPbL_XbPEHNzeuQf4qqglz.png" group-title="MAKEDONIJA", MRT 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33582
 
-#EXTINF:-1 tvg-id="CityPlay" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/cityplay.gif" group-title="Music", CityPlay
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69400
+#EXTINF:-1 tvg-id="MRT 2 HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGx-Oa75C97pk19NUvl4lO3Z1WhdWjPMzGLa_da3NEZkC.png" group-title="MAKEDONIJA", MRT 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33581
 
-#EXTINF:-1 tvg-id="Toxic Folk" tvg-logo="https://repo.ottshow.net/pikoni/music/toxic-folk.gif" group-title="Music", Toxic Folk
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/66261
+#EXTINF:-1 tvg-id="MRT 3 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKiPNRhNR8XehlVJK8UCzEG8CSZn3pONIQT8UrSQ6CpIukbNGBtU53Bh2FT5gAt9z6jGYygyFFkQG4TH6ZkKj_E6-3iDojZV0De17opM9yWG7Q.png" group-title="MAKEDONIJA", MRT 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33580
 
-#EXTINF:-1 tvg-id="tv-duga-sat" tvg-logo="http://repo.ottshow.net/pikoni/music/tvduga.gif" group-title="Music", Duga TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/549
+#EXTINF:-1 tvg-id="Nasha TV HD" tvg-logo="https://i.ibb.co/ChK4mrK/images.png" group-title="MAKEDONIJA", Nasha TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33575
 
-#EXTINF:-1 tvg-id="KCN 1" tvg-logo="http://repo.ottshow.net/pikoni/music/kcn1.gif" group-title="Music", KCN 1
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/630
+#EXTINF:-1 tvg-id="ROMA TV HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGzBCmZQ9egOgNZ2KbCOI-PJ64AX4Q7WERlY90-5RjQTJ.png" group-title="MAKEDONIJA", ROMA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33574
 
-#EXTINF:-1 tvg-id="KCN 2" tvg-logo="http://repo.ottshow.net/pikoni/music/kcn2.gif" group-title="Music", KCN 2
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/641
+#EXTINF:-1 tvg-id="Sitel HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG1n31g9IDEkdwA7vgYhuBJco7uMZgIuFkzqcxOLDW9l_.png" group-title="MAKEDONIJA", Sitel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33578
 
-#EXTINF:-1 tvg-id="bravo!" tvg-logo="https://repo.ottshow.net/pikoni/pikoni%20novi/music/bravo.gif" group-title="Music", bravo!
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/74027
+#EXTINF:-1 tvg-id="SKY FOLK HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG1V8uBhaYMDSxNicoFyBQzsXzf8X1RIiN5G_SDUyv-hq.png" group-title="MAKEDONIJA", SKY FOLK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33564
 
-#EXTINF:-1 tvg-id="DMC Tv" tvg-logo="https://repo.ottshow.net/pikoni/ukon34/music/dmctv.gif" group-title="Music", DMC Tv
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69133
+#EXTINF:-1 tvg-id="STAR FOLK TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Star_TV_logo.png" group-title="MAKEDONIJA", STAR FOLK TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33555
 
-#EXTINF:-1 tvg-id="jugoton-tv" tvg-logo="http://repo.ottshow.net/pikoni/music/jugoton.gif" group-title="Music", Jugoton TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/251
+#EXTINF:-1 tvg-id="Telma HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG-BCoSg9o1zBJmNYfUYsQAbRN7IJ302MVLi_mHBlJT1q.png" group-title="MAKEDONIJA", Telma HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33560
 
-#EXTINF:-1 tvg-id="cmc" tvg-logo="http://repo.ottshow.net/pikoni/music/cmctv.gif" group-title="Music", CMC
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/113
+#EXTINF:-1 tvg-id="TV Sonce HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaGzl1aRSmtV9q5Kj1GavYyQ1u1yGla9bECkpNFsEaCMQ6.png" group-title="MAKEDONIJA", TV Sonce HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33558
 
-#EXTINF:-1 tvg-id="Banovina" tvg-logo="https://repo.ottshow.net/pikoni/hrvatska/banovinatv.gif" group-title="Music", Banovina
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1552
+#EXTINF:-1 tvg-id="TV Sutel HD" tvg-logo="http://45.155.90.50:8080//images/2qlH6r2ibxRIMBAZHuDaG5Nk5ws3mD6haIjY97JUt1vwSXTtAjO9IK0sGE5FWVtM.png" group-title="MAKEDONIJA", TV Sutel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33557
 
-#EXTINF:-1 tvg-id="Klape i Tambure" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/klapeitambure.gif" group-title="Music", Klape i Tambure
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69348
+#EXTINF:-1 tvg-id="TV.Plus.rs" tvg-logo="https://i.ibb.co/SfsdX6q/tvpluss.png" group-title="MAKEDONIJA", Tv+ HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33561
 
-#EXTINF:-1 tvg-id="Croatia Records" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/croatiarecords.gif" group-title="Music", Croatia Records
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69902
+#EXTINF:-1 tvg-id="PRVA TV CG HD" tvg-logo="http://45.155.90.50:8080//images/Fju3CFV3GOA1EwbQ6Nyiwp1CJ7AFcxHj5v4_rHW3C3Af8H5l0QSbEOYw7WYe8HiGyP0tFRwHnAFsFxFZdrWvryPR7LO46CTaWyFr9vSFu9E.png" group-title="MAKEDONIJA", PRVA TV CG HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33587
 
-#EXTINF:-1 tvg-id="pink-hits" tvg-logo="http://repo.ottshow.net/pikoni/music/pinkhits.gif" group-title="Music", Pink Hits
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/4140
+#EXTINF:-1 tvg-id="FOX Crime HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omlYaqs0mcYjWX31TyZAiPL.png" group-title="SLOVENIJA", FOX Crime HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33547
 
-#EXTINF:-1 tvg-id="pink-n-roll" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/pinknroll.gif" group-title="Music", Pink n Roll
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69401
+#EXTINF:-1 tvg-id="Golica HD" tvg-logo="http://smartntv.pro/logokanali/muzik/golicacc.png" group-title="SLOVENIJA", Golica HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33543
 
-#EXTINF:-1 tvg-id="balkanika" tvg-logo="http://repo.ottshow.net/pikoni/music/balkanka.gif" group-title="Music", Balkanika
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/239
+#EXTINF:-1 tvg-id="History.HD.hr" tvg-logo="https://ophion.feralhosting.com/epg/logos/UK/SkyHistory.uk.png" group-title="SLOVENIJA", History HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33542
 
-#EXTINF:-1 tvg-id="Krone Hit" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/kronehit.gif" group-title="Music", Krone Hit
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69786
+#EXTINF:-1 tvg-id="Planet TV HD" tvg-logo="http://repo.ottshow.net/pikoni/slovenia/planettv.gif" group-title="SLOVENIJA", Planet TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33541
 
-#EXTINF:-1 tvg-id="mtv-hits-international" tvg-logo="http://repo.ottshow.net/pikoni/music/mtvhits.gif" group-title="Music", MTV Hits
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/16758
+#EXTINF:-1 tvg-id="POP BRIO HD" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530LTzSgElNvDFT34GC2ApIwi7ZvaVVCjr7OUk7F2w2BXW.png" group-title="SLOVENIJA", POP BRIO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33540
 
-#EXTINF:-1 tvg-id="mtv00s" tvg-logo="http://repo.ottshow.net/pikoni/music/vh1.gif" group-title="Music", MTV 00s
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/50
+#EXTINF:-1 tvg-id="POP KINO HD" tvg-logo="http://smartntv.pro/logokanali/slov/kinoo.png" group-title="SLOVENIJA", POP KINO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33539
 
-#EXTINF:-1 tvg-id="MTV 80s" tvg-logo="https://repo.ottshow.net/pikoni/poljednji/music/mtv80s.gif" group-title="Music", MTV 80s
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/69350
+#EXTINF:-1 tvg-id="POP OTO HD" tvg-logo="http://repo.ottshow.net/pikoni/slovenia/popoto.gif" group-title="SLOVENIJA", POP OTO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33538
 
-#EXTINF:-1 tvg-id="mtv-dance-international" tvg-logo="http://repo.ottshow.net/pikoni/music/mtvdance.gif" group-title="Music", MTV Club
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/16759
+#EXTINF:-1 tvg-id="SLO1.hr" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530EQtn1ZADIHiJPkgqQ3eDmq7qn64pSJAR5uUWDRcy69b.png" group-title="SLOVENIJA", SLO 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33536
 
-#EXTINF:-1 tvg-id="pink" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkhd.gif" group-title="Pink", PINK HD
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/5
+#EXTINF:-1 tvg-id="SLO2.hr" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530A4__EK_b8NjJh1EIlJ2QqihusdbZwevETq_AXbHyyvz.png" group-title="SLOVENIJA", SLO 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33535
 
-#EXTINF:-1 tvg-id="pink" tvg-logo="http://repo.ottshow.net/pikoni/pink/pink.gif" group-title="Pink", Pink
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/30275
+#EXTINF:-1 tvg-id="SLO 3 HD" tvg-logo="http://45.155.90.50:8080//images/cZsUwq4WgmS13D1eN22hVd-fookNxgAtDUMYerTMBJWfjLUyoCEzhVZ_8HRG_VA0pfFvL5qFkoWR3fIYWo530KLy3WQzDP5FfUNFg-XEVWnBsLNJesGIbXp8Y7As35CW.png" group-title="SLOVENIJA", SLO 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33534
 
-#EXTINF:-1 tvg-id="pink-bih" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkbh.gif" group-title="Pink", Pink BH
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/12616
+#EXTINF:-1 tvg-id="B92.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKjUUTEH1v11aNZ8ZbJxbLUbclKeqTnIqdCQ0UlXUkAgeYtfepjrAQo4PvTfp-PW63G6xwyBoQrduK2yKXnSEHz_QXo7_D7dV1y9KV4jHq4bHu_Vwn6pilxt7NhbNNlwySHFB7ONNs-QSjFcekpHS0Qi.png" group-title="SRBIJA", B92 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33745
 
-#EXTINF:-1 tvg-id="Pink Vesti" tvg-logo="https://repo.ottshow.net/pikoni/pink/pinkvesti.gif" group-title="Pink", Pink Vesti
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/67719
+#EXTINF:-1 tvg-id="Euronews.hr" tvg-logo="https://i.ibb.co/LkwfScv/euronews-sr-250x150.png" group-title="SRBIJA", Euronews HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33684
 
-#EXTINF:-1 tvg-id="Narodna TV" tvg-logo="noimage.png" group-title="Pink", Narodna TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/81555
+#EXTINF:-1 tvg-id="Happy.TV.hr" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4P4cN0Dx2vjN7rUs845gTETvXe-BubKMiitOrlWTFzJ3w.png" group-title="SRBIJA", Happy TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33742
 
-#EXTINF:-1 tvg-id="pink-film" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkfilm.gif" group-title="Pink", Pink Film
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/6
+#EXTINF:-1 tvg-id="K1 TV HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4Nx6PjaL0NsQlkYDZBqqks6XRnEe2HpNWX8eQVDcYsVPA.png" group-title="SRBIJA", K1 TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33709
 
-#EXTINF:-1 tvg-id="pink-action" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkaction.gif" group-title="Pink", Pink Action
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/150
+#EXTINF:-1 tvg-id="K::CN.1.rs" tvg-logo="http://45.155.90.50:8080//images/Y_EhZaxGwssDVtP5z8h-lUpYRTrYomieNpzp9i5w_6wC7S339fw7MwTePYlo_2ezi8ry0-wFRSTTuKlEAJuGNg.png" group-title="SRBIJA", KCN 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33705
 
-#EXTINF:-1 tvg-id="pink-classic" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkclasic.gif" group-title="Pink", Pink Classic
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1182
+#EXTINF:-1 tvg-id="KCN 2 HD" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKgRC1axFt2WzMeV8i0FGmAYNruZnhFFqefIpaE7QgFNPjUlFv4GtXLEEeOq3zm7Xuh4W2U21Qe2MM_Ct7hf53gCo3a01_uKx5zxXnI8VkS9fAVcesmJPpbx7GDBmNG0ZaKeVc82KjlijRE3GvbBm6Tf.png" group-title="SRBIJA", KCN 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33704
 
-#EXTINF:-1 tvg-id="pink-comedy" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkcomedy.gif" group-title="Pink", Pink Comedy
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/42
+#EXTINF:-1 tvg-id="KCN 3 HD" tvg-logo="http://45.155.90.50:8080//images/Y_EhZaxGwssDVtP5z8h-lUpYRTrYomieNpzp9i5w_6y-ZDyKC423XDwF-6seM9NP0b8XMtv2-UjtloFSOqh8pA.png" group-title="SRBIJA", KCN 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33703
 
-#EXTINF:-1 tvg-id="pink-movies-2" tvg-logo="noimage.png" group-title="Pink", Pink Premium
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/77668
+#EXTINF:-1 tvg-id="Kurir.TV.rs" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4NQQtE-qhK_tl1chDXFqyvCaCawK7KS7ugLiNS0T7zgDQ.png" group-title="SRBIJA", Kurir TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33708
 
-#EXTINF:-1 tvg-id="pink-movies-3" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkcrime&mystery.gif" group-title="Pink", Pink Crime & Mystery
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/110
+#EXTINF:-1 tvg-id="Mlava TV HD" tvg-logo="http://repo.ottshow.net/pikoni/srbija/mlavatv.gif" group-title="SRBIJA", Mlava TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33682
 
-#EXTINF:-1 tvg-id="pink-family" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkfamily.gif" group-title="Pink", Pink Family
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/614
+#EXTINF:-1 tvg-id="N1 (b) HD" tvg-logo="https://cdn-0.tvprofil.com/img/kanali-logo/n1-logo.png" group-title="SRBIJA", N1 (b) HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33743
 
-#EXTINF:-1 tvg-id="pink-horror" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkhoror.gif" group-title="Pink", Pink Horror
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/108
+#EXTINF:-1 tvg-id="N1 HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4OqT_cXj6CyvG_d736zDudNNr4PYK9BxgKXqX92tFDRqQ.png" group-title="SRBIJA", N1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33744
 
-#EXTINF:-1 tvg-id="pink-movies" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkmovies.gif" group-title="Pink", Pink Movies
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1143
+#EXTINF:-1 tvg-id="NOVA S HD" tvg-logo="http://45.155.90.50:8080//images/6o8hUvtvg1LrtDEKnzdmNzkh3gg-4h-L91Tym8zHV4OYRztGN1rbM99PAhS2lc6OlZBbHxIkQG0JWttbt4n6aw.png" group-title="SRBIJA", NOVA S HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33702
 
-#EXTINF:-1 tvg-id="pink-movies-2" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkromance.gif" group-title="Pink", Pink Romance
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2796
+#EXTINF:-1 tvg-id="Prva.Kick.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omZFChFErUivCIRPpr0tUUJ.png" group-title="SRBIJA", PRVA KICK HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33701
 
-#EXTINF:-1 tvg-id="pink-movies-3" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkscifi&fantasy.gif" group-title="Pink", Pink Sci-Fi & Fantasy
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1412
+#EXTINF:-1 tvg-id="Prva.MAX.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okr4omRtU2VmCL9mCS5CoKR.png" group-title="SRBIJA", PRVA MAX HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33700
 
-#EXTINF:-1 tvg-id="pink-movies-2" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkthriler.gif" group-title="Pink", Pink Thriller
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/111
+#EXTINF:-1 tvg-id="PRVA PLUS HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olbpWXKp83SJYWVDcxQsZl_.png" group-title="SRBIJA", PRVA PLUS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33699
 
-#EXTINF:-1 tvg-id="pink-western" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkwestern.gif" group-title="Pink", Pink Western
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/49
+#EXTINF:-1 tvg-id="PRVA TV HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onHQB7vI_SW1FUQy5jvG5n2.png" group-title="SRBIJA", PRVA TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33746
 
-#EXTINF:-1 tvg-id="pink-world-cinema" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkworldcinema.gif" group-title="Pink", Pink World Cinema
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/153
+#EXTINF:-1 tvg-id="Prva.World.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omBY5OG2hn9E9WgYc2aBenO.png" group-title="SRBIJA", PRVA World HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33698
 
-#EXTINF:-1 tvg-id="pink-2" tvg-logo="http://repo.ottshow.net/pikoni/pink/redtv.gif" group-title="Pink", Red TV
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/37937
+#EXTINF:-1 tvg-id="Reality Parovi HD" tvg-logo="noimage.png" group-title="SRBIJA", Reality Parovi HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33741
 
-#EXTINF:-1 tvg-id="pink-plus" tvg-logo="http://repo.ottshow.net/pikoni/pink/pink_plus.gif" group-title="Pink", Pink Plus
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35958
+#EXTINF:-1 tvg-id="Red.TV.rs" tvg-logo="http://45.155.90.50:8080//images/VsbfhsmEnQ3OVcjOsrgrnG1BhiP8SOPTIpPn-RZ8sLU.png" group-title="SRBIJA", RED TV HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33697
 
-#EXTINF:-1 tvg-id="pink-extra" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkextra.gif" group-title="Pink", Pink Extra
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1211
+#EXTINF:-1 tvg-id="RTS.1.HD.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG3_dnS2FxaKHR9vd8ADvGgcy1qBuF__WKqgtKAUjZCgg.png" group-title="SRBIJA", RTS 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33749
 
-#EXTINF:-1 tvg-id="pink-reality" tvg-logo="http://web.izipizi1.info/pi/pink-reality.png" group-title="Pink", Pink Reality
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/35
+#EXTINF:-1 tvg-id="RTS.2.HD.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG3_dnS2FxaKHR9vd8ADvGgyy-fRgIZlhcjOA6Q8_zucQ.png" group-title="SRBIJA", RTS 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33748
 
-#EXTINF:-1 tvg-id="htv1" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkkuvar.gif" group-title="Pink", Pink Kuvar
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/43
+#EXTINF:-1 tvg-id="RTS.3.HD.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok_NY1nQglvQIDphTpzXmIp.png" group-title="SRBIJA", RTS 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33747
 
-#EXTINF:-1 tvg-id="pink-pedia" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkpedia.gif" group-title="Pink", Pink Pedia
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1140
+#EXTINF:-1 tvg-id="RTS.Drama.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om4l-JeXzf_-9aE7_uxqEkc.png" group-title="SRBIJA", RTS Drama HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33696
 
-#EXTINF:-1 tvg-id="pink-style" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkstyle.gif" group-title="Pink", Pink Style
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1144
+#EXTINF:-1 tvg-id="RTS.Kolo.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om-c6Db9-PMNOF8-yj6RrLB.png" group-title="SRBIJA", RTS KOLO HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33695
 
-#EXTINF:-1 tvg-id="pink-soap" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinksoap.gif" group-title="Pink", Pink Soap
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1214
+#EXTINF:-1 tvg-id="RTS.Muzika.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WFO75bACLAMRB37GaS1fOiCcsVYuzanAa92ETvI56rzdg.png" group-title="SRBIJA", RTS Muzika HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33694
 
-#EXTINF:-1 tvg-id="pink-show" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkshow.gif" group-title="Pink", Pink Show
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/211
+#EXTINF:-1 tvg-id="RTS.Svet.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olfvGhZ07pEU6C6_x4mVpRk.png" group-title="SRBIJA", RTS SVET HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33693
 
-#EXTINF:-1 tvg-id="pink-zabava" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkzabava.gif" group-title="Pink", Pink Zabava
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2795
+#EXTINF:-1 tvg-id="RTS.Trezor.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WEOPxLFgS-XtRMIqfdpYDfA50IG2o61Z_SxnCkE6KZbtQ.png" group-title="SRBIJA", RTS Trezor HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33692
 
-#EXTINF:-1 tvg-id="pink-world" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkworld.gif" group-title="Pink", Pink World
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1142
+#EXTINF:-1 tvg-id="RTS.Život.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olBRCst7FzQ4xyBcSTXIVfl.png" group-title="SRBIJA", RTS Zivot HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33691
 
-#EXTINF:-1 tvg-id="pink-ha-ha" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinkhaha.gif" group-title="Pink", Pink HA HA
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/1161
+#EXTINF:-1 tvg-id="RTV1.hr" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onvM3DQWEMmXCgDZ6I5Zxn0.png" group-title="SRBIJA", RTV 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33690
 
-#EXTINF:-1 tvg-id="pink-lol" tvg-logo="http://repo.ottshow.net/pikoni/pink/pinklol.gif" group-title="Pink", Pink LOL
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/2612
+#EXTINF:-1 tvg-id="RTV2.hr" tvg-logo="noimage.png" group-title="SRBIJA", RTV 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33689
 
-#EXTINF:-1 tvg-id="pink-serije" tvg-logo="https://repo.ottshow.net/pikoni/pink/pinkserije.gif" group-title="Pink", Pink Serije
-http://ottshow.net:80/Miljenko.gospocic9/Reactor10050/79614
+#EXTINF:-1 tvg-id="RTV.Novi.Pazar.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1om9aOJRstcU7DpH-ARr4VIv.png" group-title="SRBIJA", RTV NOVI Pazar HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33687
+
+#EXTINF:-1 tvg-id="SOS HD" tvg-logo="https://static.vecteezy.com/ti/vecteur-libre/p1/20618054-vecteur-d-icone-de-signal-de-detresse-sos-pour-la-conception-graphique-le-logo-le-site-web-les-medias-sociaux-l-application-mobile-l-illustration-de-l-interface-utilisateur-vectoriel.jpg" group-title="SRBIJA", SOS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33686
+
+#EXTINF:-1 tvg-id="Studio.B.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1on2qYpKiaU6ktdM8e3dwmeA.png" group-title="SRBIJA", Studio B HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33685
+
+#EXTINF:-1 tvg-id="Tanjug HD" tvg-logo="https://www.cenzolovka.rs/wp-content/uploads/2014/08/tanjug-logo.png" group-title="SRBIJA", Tanjug HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33706
+
+#EXTINF:-1 tvg-id="TV.Belle.Amie.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYY_DJB8LK1EfYmcNL4AEQPrRWo3R4yMKcFJMGZljh8nHg.png" group-title="SRBIJA", TV Belle AMIE HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33681
+
+#EXTINF:-1 tvg-id="TV.Hram.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ontE07st3yeHC51ha2v1WBm.png" group-title="SRBIJA", TV HRAM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33680
+
+#EXTINF:-1 tvg-id="TV.Jefimija.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol03GCRqm0GuvYOSErUiADc.jpg" group-title="SRBIJA", TV Jefimija HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33679
+
+#EXTINF:-1 tvg-id="TV.Kruševac.rs" tvg-logo="http://xplatinmedia.com:8080/images/e3041bb38aa5590c8134015cd36b4b09.png" group-title="SRBIJA", TV Krusevac HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33678
+
+#EXTINF:-1 tvg-id="TV Palma PLUS Jagodina HD" tvg-logo="https://i.ibb.co/SsV735q/tv-palma-plus-176x176.png" group-title="SRBIJA", TV Palma PLUS Jagodina HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33676
+
+#EXTINF:-1 tvg-id="TV.Pirot.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRgFZ5aHqiMGe26EJ0SCyHQ1.png" group-title="SRBIJA", TV Pirot HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33675
+
+#EXTINF:-1 tvg-id="Zadruga 1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onDRYEH2hz3Manhai6F0d07.png" group-title="SRBIJA", Zadruga 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33673
+
+#EXTINF:-1 tvg-id="Zadruga 2 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ol_mZiWRenfX5ejmq81jdtw.png" group-title="SRBIJA", Zadruga 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33672
+
+#EXTINF:-1 tvg-id="Zadruga 3 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okyvzWTvw62ayGV7zMvqvLN.png" group-title="SRBIJA", Zadruga 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33671
+
+#EXTINF:-1 tvg-id="PINK 1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okEN17OH3i1MOQHLJ2AmRH7.png" group-title="PINK PAKET", PINK 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33740
+
+#EXTINF:-1 tvg-id="PINK 2 HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TG-6dNDbrYw8s3f14tTSq6q_WW5Z-6cT1aTPh6UvGc8J.png" group-title="PINK PAKET", PINK 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33739
+
+#EXTINF:-1 tvg-id="PINK 3 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omp_N-Np1FuG6BlHPd9Cn_S.png" group-title="PINK PAKET", PINK 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33738
+
+#EXTINF:-1 tvg-id="Pink.Action.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omKE06Qb0Hu1ZgImmKlG6OP.png" group-title="PINK PAKET", PINK Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33737
+
+#EXTINF:-1 tvg-id="Pink.Classic.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok5r4c06ELAaEMAAfzrhPkM.png" group-title="PINK PAKET", PINK Classic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33736
+
+#EXTINF:-1 tvg-id="Pink.Comedy.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olXcIzEwOZlw9hEWQlJ-U6w.png" group-title="PINK PAKET", PINK Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33735
+
+#EXTINF:-1 tvg-id="Pink.Crime.&.Mystery.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okKml6G4inOZ-FEx5wshKFQ.png" group-title="PINK PAKET", PINK Crime & Mystery HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33734
+
+#EXTINF:-1 tvg-id="Pink.Extra.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onndohateADkXu33Y3V6rEM.png" group-title="PINK PAKET", PINK Extra HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33733
+
+#EXTINF:-1 tvg-id="Pink.Family.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olao9Hr6nk51Tk-fOYexxbk.png" group-title="PINK PAKET", PINK Family HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33732
+
+#EXTINF:-1 tvg-id="Pink.Fashion.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omlW8PgYmE6k0HfW6UxN5xS.png" group-title="PINK PAKET", PINK Fashion HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33731
+
+#EXTINF:-1 tvg-id="Pink.Film.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok5evTsT5rBYlJTsXad9x5A.png" group-title="PINK PAKET", PINK FILM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33730
+
+#EXTINF:-1 tvg-id="PINK HAHA HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olHrLXjxPEp8bCNHjovi2PT.png" group-title="PINK PAKET", PINK HAHA HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33729
+
+#EXTINF:-1 tvg-id="Pink.Horror.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omk-DwTMzHx5wXQDD_fQIF9.png" group-title="PINK PAKET", PINK Horror HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33728
+
+#EXTINF:-1 tvg-id="Pink.Koncert.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRiXZm8G2FlNbrzlofgsuIng.png" group-title="PINK PAKET", PINK Koncert HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33727
+
+#EXTINF:-1 tvg-id="Pink.Kuvar.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onRupDgQWjTsl-JTOdIuAtv.png" group-title="PINK PAKET", PINK Kuvar HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33726
+
+#EXTINF:-1 tvg-id="PINK LOL HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oln111zl9d1XqUS2bG1j6qm.png" group-title="PINK PAKET", PINK LOL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33725
+
+#EXTINF:-1 tvg-id="Pink.Movies.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oncDgYbDrfn1Fd_lnHI5YvZ.png" group-title="PINK PAKET", PINK Movies HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33724
+
+#EXTINF:-1 tvg-id="PINK N ROLL HD" tvg-logo="https://www.lyngsat.com/logo/tv/pp/pink_n_roll.png" group-title="PINK PAKET", PINK N ROLL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33723
+
+#EXTINF:-1 tvg-id="Pink.Pedia.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onUkmMtcH1CBd3lYdTxmzQl.png" group-title="PINK PAKET", PINK Pedia HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33722
+
+#EXTINF:-1 tvg-id="Pink.Plus.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok1xTB5L0P5IG_qyX9dA52-.png" group-title="PINK PAKET", PINK PLUS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33721
+
+#EXTINF:-1 tvg-id="Pink.Premium.HD.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYZYdLEvSGPcMDjAeHvT8sty7Ju_KFXrYE038MR6Uj4erA.png" group-title="PINK PAKET", PINK Premium HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33720
+
+#EXTINF:-1 tvg-id="Pink.Reality.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1on3p6h16-fcTNQQde3vjko7.png" group-title="PINK PAKET", PINK Reality HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33719
+
+#EXTINF:-1 tvg-id="Pink.Romance.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okhjqicYEepbUmhqaSBDd9W.png" group-title="PINK PAKET", PINK Romance HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33718
+
+#EXTINF:-1 tvg-id="Pink.Sci-Fi.&.Fantasy.rs" tvg-logo="http://www.vod-logo.net/photos/8efce0d812827202f2aa37f899597eed.jpg" group-title="PINK PAKET", PINK SCI FI & Fantasy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33717
+
+#EXTINF:-1 tvg-id="Pink.Serije.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ondxgmh2xknVOSljybX0V5M.png" group-title="PINK PAKET", PINK Serije HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33716
+
+#EXTINF:-1 tvg-id="Pink.Soap.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okNtaFjSRHhLddV8TWPDrNZ.png" group-title="PINK PAKET", PINK SOAP HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33715
+
+#EXTINF:-1 tvg-id="Pink.Thriller.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olscQAAFL5z265tY1t2utka.png" group-title="PINK PAKET", PINK Thriller HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33714
+
+#EXTINF:-1 tvg-id="Pink.Western.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omhEUQuILL2zWxOHVax2lPw.png" group-title="PINK PAKET", PINK Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33713
+
+#EXTINF:-1 tvg-id="Pink.World.Cinema.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omtPEWa3mXLhI4WOAyVmB3L.png" group-title="PINK PAKET", PINK World Cinema HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33711
+
+#EXTINF:-1 tvg-id="Pink.World.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG2YXBkYJQ4uSphbAwmtf261VMB2FRtQihP410iPiWShQ.png" group-title="PINK PAKET", PINK World HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33712
+
+#EXTINF:-1 tvg-id="Pink.Zabava.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oknzGvTxq5loaI7HXfTiLKG.png" group-title="PINK PAKET", PINK Zabava HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33710
+
+#EXTINF:-1 tvg-id="PINK 1 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okEN17OH3i1MOQHLJ2AmRH7.png" group-title="PINK PAKET", PINK 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33740
+
+#EXTINF:-1 tvg-id="PINK 2 HD" tvg-logo="http://45.155.90.50:8080//images/oFwlzK8BLupo9cLE4Eh8TG-6dNDbrYw8s3f14tTSq6q_WW5Z-6cT1aTPh6UvGc8J.png" group-title="PINK PAKET", PINK 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33739
+
+#EXTINF:-1 tvg-id="PINK 3 HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omp_N-Np1FuG6BlHPd9Cn_S.png" group-title="PINK PAKET", PINK 3 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33738
+
+#EXTINF:-1 tvg-id="Pink.Action.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omKE06Qb0Hu1ZgImmKlG6OP.png" group-title="PINK PAKET", PINK Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33737
+
+#EXTINF:-1 tvg-id="Pink.Classic.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok5r4c06ELAaEMAAfzrhPkM.png" group-title="PINK PAKET", PINK Classic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33736
+
+#EXTINF:-1 tvg-id="Pink.Comedy.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olXcIzEwOZlw9hEWQlJ-U6w.png" group-title="PINK PAKET", PINK Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33735
+
+#EXTINF:-1 tvg-id="Pink.Crime.&.Mystery.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okKml6G4inOZ-FEx5wshKFQ.png" group-title="PINK PAKET", PINK Crime & Mystery HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33734
+
+#EXTINF:-1 tvg-id="Pink.Extra.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onndohateADkXu33Y3V6rEM.png" group-title="PINK PAKET", PINK Extra HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33733
+
+#EXTINF:-1 tvg-id="Pink.Family.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olao9Hr6nk51Tk-fOYexxbk.png" group-title="PINK PAKET", PINK Family HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33732
+
+#EXTINF:-1 tvg-id="Pink.Fashion.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omlW8PgYmE6k0HfW6UxN5xS.png" group-title="PINK PAKET", PINK Fashion HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33731
+
+#EXTINF:-1 tvg-id="Pink.Film.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok5evTsT5rBYlJTsXad9x5A.png" group-title="PINK PAKET", PINK FILM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33730
+
+#EXTINF:-1 tvg-id="PINK HAHA HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olHrLXjxPEp8bCNHjovi2PT.png" group-title="PINK PAKET", PINK HAHA HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33729
+
+#EXTINF:-1 tvg-id="Pink.Horror.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omk-DwTMzHx5wXQDD_fQIF9.png" group-title="PINK PAKET", PINK Horror HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33728
+
+#EXTINF:-1 tvg-id="Pink.Koncert.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88mTytCHclD4yKfw9t7x1pRiXZm8G2FlNbrzlofgsuIng.png" group-title="PINK PAKET", PINK Koncert HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33727
+
+#EXTINF:-1 tvg-id="Pink.Kuvar.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onRupDgQWjTsl-JTOdIuAtv.png" group-title="PINK PAKET", PINK Kuvar HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33726
+
+#EXTINF:-1 tvg-id="PINK LOL HD" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oln111zl9d1XqUS2bG1j6qm.png" group-title="PINK PAKET", PINK LOL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33725
+
+#EXTINF:-1 tvg-id="Pink.Movies.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oncDgYbDrfn1Fd_lnHI5YvZ.png" group-title="PINK PAKET", PINK Movies HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33724
+
+#EXTINF:-1 tvg-id="PINK N ROLL HD" tvg-logo="https://www.lyngsat.com/logo/tv/pp/pink_n_roll.png" group-title="PINK PAKET", PINK N ROLL HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33723
+
+#EXTINF:-1 tvg-id="Pink.Pedia.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1onUkmMtcH1CBd3lYdTxmzQl.png" group-title="PINK PAKET", PINK Pedia HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33722
+
+#EXTINF:-1 tvg-id="Pink.Plus.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ok1xTB5L0P5IG_qyX9dA52-.png" group-title="PINK PAKET", PINK PLUS HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33721
+
+#EXTINF:-1 tvg-id="Pink.Premium.HD.rs" tvg-logo="http://45.155.90.50:8080//images/3g3pPpn683RjmFf9NReXSP7VtVGVdC-bYbM14JftXKhH0qtCzQoXYvdCo1dkxPpRyttx3Tm7DcBt5rCA3tbJ69D6ME1fvbgK81Y8mBsFrYZYdLEvSGPcMDjAeHvT8sty7Ju_KFXrYE038MR6Uj4erA.png" group-title="PINK PAKET", PINK Premium HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33720
+
+#EXTINF:-1 tvg-id="Pink.Reality.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1on3p6h16-fcTNQQde3vjko7.png" group-title="PINK PAKET", PINK Reality HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33719
+
+#EXTINF:-1 tvg-id="Pink.Romance.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okhjqicYEepbUmhqaSBDd9W.png" group-title="PINK PAKET", PINK Romance HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33718
+
+#EXTINF:-1 tvg-id="Pink.Sci-Fi.&.Fantasy.rs" tvg-logo="http://www.vod-logo.net/photos/8efce0d812827202f2aa37f899597eed.jpg" group-title="PINK PAKET", PINK SCI FI & Fantasy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33717
+
+#EXTINF:-1 tvg-id="Pink.Serije.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1ondxgmh2xknVOSljybX0V5M.png" group-title="PINK PAKET", PINK Serije HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33716
+
+#EXTINF:-1 tvg-id="Pink.Soap.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1okNtaFjSRHhLddV8TWPDrNZ.png" group-title="PINK PAKET", PINK SOAP HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33715
+
+#EXTINF:-1 tvg-id="Pink.Thriller.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1olscQAAFL5z265tY1t2utka.png" group-title="PINK PAKET", PINK Thriller HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33714
+
+#EXTINF:-1 tvg-id="Pink.Western.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omhEUQuILL2zWxOHVax2lPw.png" group-title="PINK PAKET", PINK Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33713
+
+#EXTINF:-1 tvg-id="Pink.World.Cinema.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1omtPEWa3mXLhI4WOAyVmB3L.png" group-title="PINK PAKET", PINK World Cinema HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33711
+
+#EXTINF:-1 tvg-id="Pink.World.rs" tvg-logo="http://45.155.90.50:8080//images/G1sGv-Zd29JE-qEl73KOvTqOdJNVeGET-3cwr_sa7WG2YXBkYJQ4uSphbAwmtf261VMB2FRtQihP410iPiWShQ.png" group-title="PINK PAKET", PINK World HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33712
+
+#EXTINF:-1 tvg-id="Pink.Zabava.rs" tvg-logo="http://45.155.90.50:8080//images/2DqyqUlxYdIWX8ajDjP88t10fV57Pft3LEOYacaN1oknzGvTxq5loaI7HXfTiLKG.png" group-title="PINK PAKET", PINK Zabava HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/33710
+
+
 
 
 
