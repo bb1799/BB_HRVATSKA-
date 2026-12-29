@@ -1237,7 +1237,6 @@ skip
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.icons8.com/color/512/sonic-the-hedgehog-1.png" group-title="MARTINO", SONIK+1
 https://www.youtube.com/embed/NOnssHkEYE8
 
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.icons8.com/color/512/sonic-the-hedgehog-1.png" group-title="MARTINO", SONIK+2
 https://www.youtube.com/embed/YCJAtT73aK8
 
@@ -1245,19 +1244,19 @@ https://www.youtube.com/embed/YCJAtT73aK8
 https://www.youtube.com/embed/jncPGKomoeY
 
 #EXTINF:-1 tvg-id="Looney Tunes" tvg-logo="https://i.imgur.com/gVMdQt2.gif" group-title="MARTINO", Looney Tunes
-http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/45122.m3u
+http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/45122.ts
 
 #EXTINF:-1 tvg-id="Tom and Jerry" tvg-logo="http://repo.ottshow.net/pikoni/kids/tomandjerry.gif" group-title="MARTINO", Tom and Jerry
-http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/67747.m3u
+http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/67747.ts
 
 #EXTINF:-1 tvg-id="Maša i Medo" tvg-logo="http://repo.ottshow.net/pikoni/kids/masaimedo.gif" group-title="MARTINO", Maša i Medo
-http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/67743.m3u
+http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/67743.ts
 
 #EXTINF:-1 tvg-id="Profesor Baltazar" tvg-logo="http://repo.ottshow.net/pikoni/ikone5/profesorbaltezar.gif" group-title="MARTINO", Profesor Baltazar
-http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/72020.m3u
+http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/72020.ts
 
 #EXTINF:-1 tvg-id="Bolek i Lolek" tvg-logo="http://repo.ottshow.net/pikoni/ikone5/bolekilolek.gif" group-title="MARTINO", Bolek i Lolek
-http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/72024.m3u
+http://ottshow.net/live/Miljenko.gospocic9/Reactor10050/72024.ts
 
 #EXTINF:-1 group-title="MARTINO", ***PJESMICE***
 skip
